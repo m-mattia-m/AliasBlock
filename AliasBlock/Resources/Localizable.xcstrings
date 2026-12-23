@@ -1,0 +1,4104 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@\n\nMigadu blocks this sender for all addresses of %@, not only for %@. Your address stays active. The block stays until you remove it.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@\n\nMigadu blocks this sender for all addresses of %2$@, not only for %3$@. Your address stays active. The block stays until you remove it."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@\n\nMigadu blockiert diesen Absender für alle Adressen von %2$@, nicht nur für %3$@. Deine Adresse bleibt aktiv. Die Blockierung bleibt, bis du sie aufhebst."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@\n\nMigadu bloquea a este remitente para todas las direcciones de %2$@, no solo para %3$@. Tu dirección sigue activa. El bloqueo se mantiene hasta que lo quites."
+          }
+        }
+      }
+    },
+    "%@\n\nMigadu will reject all mail to this address, including password resets and receipts.\n\nBlocking time: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@\n\nMigadu will reject all mail to this address, including password resets and receipts.\n\nBlocking time: %2$@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@\n\nMigadu lehnt dann alle Mails an diese Adresse ab, auch zum Zurücksetzen von Passwörtern und Quittungen.\n\nBlockierdauer: %2$@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@\n\nMigadu rechazará todo el correo a esta dirección, también los restablecimientos de contraseña y los recibos.\n\nDuración del bloqueo: %2$@"
+          }
+        }
+      }
+    },
+    "%@ is a real mailbox or alias in Migadu. It can't be blocked here.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ist ein echtes Postfach oder ein Alias in Migadu und kann hier nicht blockiert werden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ es un buzón o alias real en Migadu. No se puede bloquear aquí."
+          }
+        }
+      }
+    },
+    "%@ is already in the app.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ist bereits in der App."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ya está en la app."
+          }
+        }
+      }
+    },
+    "%@ is not one of your selected domains.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ gehört nicht zu deinen ausgewählten Domains."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ no es uno de tus dominios seleccionados."
+          }
+        }
+      }
+    },
+    "%lld messages": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld message"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld messages"
+                }
+              }
+            }
+          }
+        },
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Mail"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Mails"
+                }
+              }
+            }
+          }
+        },
+        "es": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld mensaje"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld mensajes"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "**Apple:** if you share analytics with app developers in the iOS settings, Apple may pass on crash reports.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Apple:** Wenn du in den iOS-Einstellungen Analysedaten mit App-Entwicklern teilst, kann Apple Absturzberichte weitergeben."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Apple:** si en los ajustes de iOS compartes análisis con los desarrolladores, Apple puede transmitir informes de fallos."
+          }
+        }
+      }
+    },
+    "**DNS:** to check your alias domains, the app looks up their public records with the DNS servers your iPhone uses.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**DNS:** Um deine Alias-Domains zu prüfen, fragt die App deren öffentliche Einträge bei den DNS-Servern ab, die dein iPhone verwendet."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**DNS:** para comprobar tus dominios alias, la app consulta sus registros públicos en los servidores DNS que usa tu iPhone."
+          }
+        }
+      }
+    },
+    "**Mail headers:** recipient, sender, subject and date of received mail. The app never opens the content of a message. Subjects and message lists are not saved.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Mail-Kopfzeilen:** Empfänger, Absender, Betreff und Datum empfangener Mails. Die App öffnet nie den Inhalt einer Nachricht. Betreffzeilen und Nachrichtenlisten werden nicht gespeichert."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Cabeceras de correo:** destinatario, remitente, asunto y fecha del correo recibido. La app nunca abre el contenido de un mensaje. Los asuntos y las listas de mensajes no se guardan."
+          }
+        }
+      }
+    },
+    "**Migadu:** the app talks directly to your Migadu account, over encrypted connections. Migadu's own privacy policy applies there.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Migadu:** Die App kommuniziert über verschlüsselte Verbindungen direkt mit deinem Migadu-Konto. Dort gilt die Datenschutzerklärung von Migadu."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Migadu:** la app se comunica directamente con tu cuenta de Migadu mediante conexiones cifradas. Allí se aplica la política de privacidad de Migadu."
+          }
+        }
+      }
+    },
+    "**Saved on the iPhone:** a list of your addresses with last sender, date and message count, blocked addresses and senders, your settings and the end dates of blocks.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Auf dem iPhone gespeichert:** eine Liste deiner Adressen mit letztem Absender, Datum und Anzahl Nachrichten, blockierte Adressen und Absender, deine Einstellungen und die Enddaten von Blockierungen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Guardado en el iPhone:** una lista de tus direcciones con el último remitente, la fecha y el número de mensajes, las direcciones y los remitentes bloqueados, tus ajustes y las fechas de fin de los bloqueos."
+          }
+        }
+      }
+    },
+    "**Web pages:** if you turn on the Safari extension, it looks for email fields on the websites you allow, and fills in an address when you tap one. It saves nothing and sends nothing to anyone. It knows only your domain names.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Webseiten:** Wenn du die Safari-Erweiterung einschaltest, sucht sie auf den erlaubten Websites nach E-Mail-Feldern und füllt eine Adresse ein, wenn du eine antippst. Sie speichert nichts und sendet niemandem etwas. Sie kennt nur deine Domainnamen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Páginas web:** si activas la extensión de Safari, busca campos de correo en los sitios que permites y rellena una dirección cuando la tocas. No guarda nada ni envía nada a nadie. Solo conoce los nombres de tus dominios."
+          }
+        }
+      }
+    },
+    "**Your logins:** account email, API key and mailbox logins. They are used only to sign in to your Migadu account. The API key and passwords are stored in this iPhone's Keychain.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Deine Zugangsdaten:** Konto-E-Mail, API-Schlüssel und Postfach-Logins. Sie dienen nur zur Anmeldung bei deinem Migadu-Konto. API-Schlüssel und Passwörter liegen im Schlüsselbund dieses iPhones."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Tus accesos:** correo de la cuenta, clave de API y accesos a los buzones. Solo se usan para iniciar sesión en tu cuenta de Migadu. La clave de API y las contraseñas se guardan en el llavero de este iPhone."
+          }
+        }
+      }
+    },
+    "**iCloud:** if the app offers it and you turn it on, the same settings are saved in your own iCloud, without the API key and passwords.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**iCloud:** Falls die App es anbietet und du es einschaltest, werden dieselben Einstellungen in deiner eigenen iCloud gesichert, ohne API-Schlüssel und Passwörter."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**iCloud:** si la app lo ofrece y lo activas, los mismos ajustes se guardan en tu propio iCloud, sin la clave de API ni las contraseñas."
+          }
+        }
+      }
+    },
+    "**iPhone backup:** settings, account email, mailbox usernames and end dates of blocks can be part of your backup. The API key and passwords are not included in a copy for another iPhone.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**iPhone-Backup:** Einstellungen, Konto-E-Mail, Postfach-Benutzernamen und Enddaten von Blockierungen können Teil deines Backups sein. API-Schlüssel und Passwörter werden nicht auf ein anderes iPhone übertragen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Copia de seguridad del iPhone:** los ajustes, el correo de la cuenta, los usuarios de los buzones y las fechas de fin de los bloqueos pueden formar parte de tu copia. La clave de API y las contraseñas no se transfieren a otro iPhone."
+          }
+        }
+      }
+    },
+    "A login is saved. Enter a new one to replace it.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Login ist gespeichert. Gib einen neuen ein, um ihn zu ersetzen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hay un acceso guardado. Introduce otro para reemplazarlo."
+          }
+        }
+      }
+    },
+    "API access": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API-Zugriff"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acceso a la API"
+          }
+        }
+      }
+    },
+    "API key": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API-Schlüssel"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave API"
+          }
+        }
+      }
+    },
+    "About": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Über die App"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acerca de"
+          }
+        }
+      }
+    },
+    "Account": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuenta"
+          }
+        }
+      }
+    },
+    "Account email": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-Mail des Kontos"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correo de la cuenta"
+          }
+        }
+      }
+    },
+    "Active": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktiv"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa"
+          }
+        }
+      }
+    },
+    "Add %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ hinzufügen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir %@"
+          }
+        }
+      }
+    },
+    "Add alias domain": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alias-Domain hinzufügen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir dominio alias"
+          }
+        }
+      }
+    },
+    "Address list": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adressliste"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lista de direcciones"
+          }
+        }
+      }
+    },
+    "Address or sender": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adresse oder Absender"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirección o remitente"
+          }
+        }
+      }
+    },
+    "Address suggestions": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adressvorschläge"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sugerencias de direcciones"
+          }
+        }
+      }
+    },
+    "Addresses": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adressen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Direcciones"
+          }
+        }
+      }
+    },
+    "Addresses appear here once they receive mail.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adressen erscheinen hier, sobald sie Mails erhalten."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las direcciones aparecen aquí cuando reciben correo."
+          }
+        }
+      }
+    },
+    "Alias domain": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alias-Domain"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dominio alias"
+          }
+        }
+      }
+    },
+    "Alias domains": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alias-Domains"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dominios alias"
+          }
+        }
+      }
+    },
+    "AliasBlock": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AliasBlock"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AliasBlock"
+          }
+        }
+      }
+    },
+    "AliasBlock is an independent app and not affiliated with Migadu.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AliasBlock ist eine unabhängige App und steht in keiner Verbindung zu Migadu."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AliasBlock es una app independiente y no está afiliada a Migadu."
+          }
+        }
+      }
+    },
+    "AliasBlock is licensed under the GNU AGPLv3.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AliasBlock steht unter der GNU AGPLv3."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AliasBlock se distribuye bajo la licencia GNU AGPLv3."
+          }
+        }
+      }
+    },
+    "AliasBlock is locked": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AliasBlock ist gesperrt"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AliasBlock está bloqueada"
+          }
+        }
+      }
+    },
+    "All": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todas"
+          }
+        }
+      }
+    },
+    "All domains": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Domains"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos los dominios"
+          }
+        }
+      }
+    },
+    "Alphabetical (A–Z)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alphabetisch (A–Z)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alfabético (A–Z)"
+          }
+        }
+      }
+    },
+    "Alphabetical (Z–A)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alphabetisch (Z–A)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alfabético (Z–A)"
+          }
+        }
+      }
+    },
+    "Another suggestion": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anderer Vorschlag"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otra sugerencia"
+          }
+        }
+      }
+    },
+    "Attention": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achtung"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atención"
+          }
+        }
+      }
+    },
+    "AutoFill": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatisch ausfüllen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autorrelleno"
+          }
+        }
+      }
+    },
+    "Block": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blockieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloquear"
+          }
+        }
+      }
+    },
+    "Block an address": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adresse blockieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloquear una dirección"
+          }
+        }
+      }
+    },
+    "Block another address": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Andere Adresse blockieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloquear otra dirección"
+          }
+        }
+      }
+    },
+    "Block sender": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Absender blockieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloquear remitente"
+          }
+        }
+      }
+    },
+    "Block this address?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Adresse blockieren?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Bloquear esta dirección?"
+          }
+        }
+      }
+    },
+    "Block this sender?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diesen Absender blockieren?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Bloquear este remitente?"
+          }
+        }
+      }
+    },
+    "Blocked": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blockiert"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloqueada"
+          }
+        }
+      }
+    },
+    "Blocked senders": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blockierte Absender"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remitentes bloqueados"
+          }
+        }
+      }
+    },
+    "Blocked until": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blockiert bis"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloqueada hasta"
+          }
+        }
+      }
+    },
+    "Blocked until %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blockiert bis %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloqueada hasta %@"
+          }
+        }
+      }
+    },
+    "Blocking": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blockieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloqueo"
+          }
+        }
+      }
+    },
+    "Blocking also rejects password resets and receipts sent to this address.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beim Blockieren werden auch Mails zum Zurücksetzen von Passwörtern und Quittungen abgelehnt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Al bloquear también se rechazan los restablecimientos de contraseña y los recibos enviados a esta dirección."
+          }
+        }
+      }
+    },
+    "Blocking time": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blockierdauer"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duración del bloqueo"
+          }
+        }
+      }
+    },
+    "Blocks %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blockiert %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloquea %@"
+          }
+        }
+      }
+    },
+    "Can't read your login": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Login kann nicht gelesen werden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede leer tu acceso"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abbrechen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        }
+      }
+    },
+    "Catch-all": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Catch-all"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Catch-all"
+          }
+        }
+      }
+    },
+    "Check and replace": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prüfen und ersetzen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprobar y reemplazar"
+          }
+        }
+      }
+    },
+    "Check and save": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prüfen und sichern"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprobar y guardar"
+          }
+        }
+      }
+    },
+    "Checking catch-all…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Catch-all wird geprüft …"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprobando el catch-all…"
+          }
+        }
+      }
+    },
+    "Choose domains": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Domains auswählen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elegir dominios"
+          }
+        }
+      }
+    },
+    "Choose the domains whose catch-all addresses you want to manage.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle die Domains, deren Catch-all-Adressen du verwalten möchtest."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige los dominios cuyas direcciones catch-all quieres gestionar."
+          }
+        }
+      }
+    },
+    "Clear saved addresses": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gespeicherte Adressen löschen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar direcciones guardadas"
+          }
+        }
+      }
+    },
+    "Come back here and pull down to check again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Komm hierher zurück und ziehe nach unten, um erneut zu prüfen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vuelve aquí y desliza hacia abajo para comprobar de nuevo."
+          }
+        }
+      }
+    },
+    "Connect": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbinden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectar"
+          }
+        }
+      }
+    },
+    "Connect Migadu": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu verbinden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectar Migadu"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weiter"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar"
+          }
+        }
+      }
+    },
+    "Copied": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopiert"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiada"
+          }
+        }
+      }
+    },
+    "Copy address": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adresse kopieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar dirección"
+          }
+        }
+      }
+    },
+    "Copy sender": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Absender kopieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar remitente"
+          }
+        }
+      }
+    },
+    "Create a key named AliasBlock and copy it here.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erstelle einen Schlüssel namens AliasBlock und kopiere ihn hierher."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crea una clave llamada AliasBlock y cópiala aquí."
+          }
+        }
+      }
+    },
+    "Create a separate login (recommended)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eigenen Login erstellen (empfohlen)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crear un acceso separado (recomendado)"
+          }
+        }
+      }
+    },
+    "DNS of %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DNS von %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DNS de %@"
+          }
+        }
+      }
+    },
+    "DNS records": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DNS-Einträge"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registros DNS"
+          }
+        }
+      }
+    },
+    "Default blocking time": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standard-Blockierdauer"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duración predeterminada"
+          }
+        }
+      }
+    },
+    "Default domain": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standard-Domain"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dominio predeterminado"
+          }
+        }
+      }
+    },
+    "Default sort": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standard-Sortierung"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orden predeterminado"
+          }
+        }
+      }
+    },
+    "Deleting your data": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Daten löschen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar tus datos"
+          }
+        }
+      }
+    },
+    "Delivers to %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zustellung an %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrega en %@"
+          }
+        }
+      }
+    },
+    "Domain": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Domain"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dominio"
+          }
+        }
+      }
+    },
+    "Domains": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Domains"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dominios"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fertig"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listo"
+          }
+        }
+      }
+    },
+    "Email": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-Mail"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correo"
+          }
+        }
+      }
+    },
+    "Enter a domain such as a.example.com.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib eine Domain wie a.example.com ein."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduce un dominio como a.example.com."
+          }
+        }
+      }
+    },
+    "Enter its address and password here. You can revoke it at any time.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib hier ihre Adresse und ihr Passwort ein. Du kannst sie jederzeit widerrufen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduce aquí su dirección y contraseña. Puedes revocarla en cualquier momento."
+          }
+        }
+      }
+    },
+    "Fewest messages": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wenigste Nachrichten"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menos mensajes"
+          }
+        }
+      }
+    },
+    "Filter": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filter"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtro"
+          }
+        }
+      }
+    },
+    "Finds received addresses": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Findet empfangene Adressen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encuentra las direcciones recibidas"
+          }
+        }
+      }
+    },
+    "Finish": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fertigstellen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finalizar"
+          }
+        }
+      }
+    },
+    "Forever": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Für immer"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para siempre"
+          }
+        }
+      }
+    },
+    "Give it its own password and allow only IMAP.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib ihr ein eigenes Passwort und erlaube nur IMAP."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asígnale su propia contraseña y permite solo IMAP."
+          }
+        }
+      }
+    },
+    "Health": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zustand"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado"
+          }
+        }
+      }
+    },
+    "If %@ has domain aliases in Migadu, add them here. The app suggests the ones it finds in your mail.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falls %@ in Migadu Domain-Aliase hat, füge sie hier hinzu. Die App schlägt jene vor, die sie in deinen Mails findet."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si %@ tiene alias de dominio en Migadu, añádelos aquí. La app sugiere los que encuentra en tu correo."
+          }
+        }
+      }
+    },
+    "In any app, tap a text field again to open its menu. Choose AutoFill, Passwords, then AliasBlock.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippe in einer beliebigen App erneut auf ein Textfeld, um das Menü zu öffnen. Wähle «Autom. ausfüllen», «Passwörter» und dann AliasBlock."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En cualquier app, vuelve a tocar un campo de texto para abrir su menú. Elige Autorrelleno, Contraseñas y luego AliasBlock."
+          }
+        }
+      }
+    },
+    "In the Migadu admin panel, open the domain and check that a mailbox exists.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne im Migadu-Adminbereich die Domain und prüfe, ob ein Postfach vorhanden ist."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En el panel de Migadu, abre el dominio y comprueba que existe un buzón."
+          }
+        }
+      }
+    },
+    "In the Migadu admin panel, open the domain and then its catch-all mailbox.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne im Migadu-Adminbereich die Domain und dann ihr Catch-all-Postfach."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En el panel de Migadu, abre el dominio y luego su buzón catch-all."
+          }
+        }
+      }
+    },
+    "Keep settings in iCloud": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen in iCloud sichern"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar ajustes en iCloud"
+          }
+        }
+      }
+    },
+    "Last received": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zuletzt empfangen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última recepción"
+          }
+        }
+      }
+    },
+    "Last sender": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzter Absender"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Último remitente"
+          }
+        }
+      }
+    },
+    "Leave demo": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demo verlassen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salir de la demo"
+          }
+        }
+      }
+    },
+    "Leave demo?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demo verlassen?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Salir de la demo?"
+          }
+        }
+      }
+    },
+    "Libraries in this app": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bibliotheken in dieser App"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bibliotecas de esta app"
+          }
+        }
+      }
+    },
+    "Licenses": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lizenzen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licencias"
+          }
+        }
+      }
+    },
+    "Load older mail": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ältere Mails laden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cargar correo anterior"
+          }
+        }
+      }
+    },
+    "Lock with Face ID": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit Face ID sperren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloquear con Face ID"
+          }
+        }
+      }
+    },
+    "MX, SPF and DKIM match Migadu's instructions.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MX, SPF und DKIM entsprechen den Vorgaben von Migadu."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MX, SPF y DKIM coinciden con las instrucciones de Migadu."
+          }
+        }
+      }
+    },
+    "Mail can arrive, but these records differ from Migadu's instructions: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mails können ankommen, aber diese Einträge weichen von den Vorgaben von Migadu ab: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El correo puede llegar, pero estos registros difieren de las instrucciones de Migadu: %@"
+          }
+        }
+      }
+    },
+    "Mailbox login": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Postfach-Login"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acceso al buzón"
+          }
+        }
+      }
+    },
+    "Messages": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mails"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mensajes"
+          }
+        }
+      }
+    },
+    "Migadu answered, but the app could not read the result. Check it in the admin panel.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu hat geantwortet, aber die App konnte das Ergebnis nicht lesen. Prüfe es im Adminbereich."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu respondió, pero la app no pudo leer el resultado. Compruébalo en el panel."
+          }
+        }
+      }
+    },
+    "Migadu can't be reached. Check your internet connection and try again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu ist nicht erreichbar. Prüfe deine Internetverbindung und versuche es erneut."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede conectar con Migadu. Comprueba tu conexión e inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "Migadu could not find this domain or mailbox.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu konnte diese Domain oder dieses Postfach nicht finden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu no encontró este dominio o buzón."
+          }
+        }
+      }
+    },
+    "Migadu delivers these to the same place, so blocking always covers all of them.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu stellt diese an denselben Ort zu, daher gilt eine Blockierung immer für alle."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu las entrega en el mismo lugar, así que el bloqueo siempre las incluye a todas."
+          }
+        }
+      }
+    },
+    "Migadu did not accept the account email and API key.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu hat die E-Mail des Kontos und den API-Schlüssel nicht akzeptiert."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu no aceptó el correo de la cuenta y la clave API."
+          }
+        }
+      }
+    },
+    "Migadu did not confirm the change. Refresh the list and check the address.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu hat die Änderung nicht bestätigt. Aktualisiere die Liste und prüfe die Adresse."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu no confirmó el cambio. Actualiza la lista y comprueba la dirección."
+          }
+        }
+      }
+    },
+    "Migadu received too many requests. Wait a moment and try again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu hat zu viele Anfragen erhalten. Warte einen Moment und versuche es erneut."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu recibió demasiadas solicitudes. Espera un momento e inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "Migadu refused the request (code %lld).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu hat die Anfrage abgelehnt (Code %lld)."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu rechazó la solicitud (código %lld)."
+          }
+        }
+      }
+    },
+    "Migadu rejects all mail to this address.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu lehnt alle Mails an diese Adresse ab."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu rechaza todo el correo a esta dirección."
+          }
+        }
+      }
+    },
+    "Migadu rejects all mail to this address. Once the time is over, the app unblocks it the next time you open it.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu weist alle Mails an diese Adresse ab. Nach Ablauf der Zeit hebt die App die Blockierung auf, sobald du sie das nächste Mal öffnest."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu rechaza todo el correo a esta dirección. Cuando pase el tiempo, la app la desbloqueará la próxima vez que la abras."
+          }
+        }
+      }
+    },
+    "Migadu reports a problem: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu meldet ein Problem: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu informa de un problema: %@"
+          }
+        }
+      }
+    },
+    "Migadu reports that all DNS records are fine.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laut Migadu sind alle DNS-Einträge in Ordnung."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Según Migadu, todos los registros DNS están bien."
+          }
+        }
+      }
+    },
+    "Migadu sent an answer the app does not understand.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu hat eine Antwort gesendet, die die App nicht versteht."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu envió una respuesta que la app no entiende."
+          }
+        }
+      }
+    },
+    "Most messages": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meiste Nachrichten"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más mensajes"
+          }
+        }
+      }
+    },
+    "Name or full address": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name oder ganze Adresse"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre o dirección completa"
+          }
+        }
+      }
+    },
+    "New iPhone": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neues iPhone"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone nuevo"
+          }
+        }
+      }
+    },
+    "Newest mail": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neueste Mail"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correo más reciente"
+          }
+        }
+      }
+    },
+    "No addresses": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Adressen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin direcciones"
+          }
+        }
+      }
+    },
+    "No blocked senders": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine blockierten Absender"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay remitentes bloqueados"
+          }
+        }
+      }
+    },
+    "No mail found": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Mails gefunden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontró correo"
+          }
+        }
+      }
+    },
+    "No mail found. Pull down to check again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Mails gefunden. Zum erneuten Prüfen nach unten ziehen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontró correo. Desliza hacia abajo para volver a comprobarlo."
+          }
+        }
+      }
+    },
+    "No mailbox login": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Postfach-Login"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin acceso al buzón"
+          }
+        }
+      }
+    },
+    "No mailbox login. Received addresses can't be found.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Postfach-Login. Empfangene Adressen können nicht gefunden werden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin acceso al buzón. No se pueden encontrar las direcciones recibidas."
+          }
+        }
+      }
+    },
+    "No subject": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Betreff"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin asunto"
+          }
+        }
+      }
+    },
+    "No, ignore it": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nein, ignorieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No, ignorarlo"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Oldest mail": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Älteste Mail"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correo más antiguo"
+          }
+        }
+      }
+    },
+    "On a website, tap the email field and then Suggest address.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippe auf einer Website auf das E-Mail-Feld und dann auf «Adresse vorschlagen»."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En un sitio web, toca el campo de correo y luego Sugerir dirección."
+          }
+        }
+      }
+    },
+    "One day": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Tag"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un día"
+          }
+        }
+      }
+    },
+    "One month": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Monat"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un mes"
+          }
+        }
+      }
+    },
+    "One week": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine Woche"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una semana"
+          }
+        }
+      }
+    },
+    "One year": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Jahr"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un año"
+          }
+        }
+      }
+    },
+    "Open AutoFill settings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen für autom. Ausfüllen öffnen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir ajustes de Autorrelleno"
+          }
+        }
+      }
+    },
+    "Open Identities and create one, for example aliasblock.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne «Identities» und erstelle eine, zum Beispiel aliasblock."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre «Identities» y crea una, por ejemplo aliasblock."
+          }
+        }
+      }
+    },
+    "Open Migadu admin panel": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migadu-Adminbereich öffnen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir el panel de Migadu"
+          }
+        }
+      }
+    },
+    "Open iOS Settings and choose Apps, Safari, Extensions.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne die iOS-Einstellungen und wähle Apps, Safari, Erweiterungen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre Ajustes de iOS y elige Apps, Safari, Extensiones."
+          }
+        }
+      }
+    },
+    "Open iOS Settings and choose General, AutoFill & Passwords.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne die iOS-Einstellungen und wähle Allgemein, Automatisch ausfüllen & Passwörter."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre Ajustes de iOS y elige General, Autorrelleno y contraseñas."
+          }
+        }
+      }
+    },
+    "Open the Migadu admin panel and sign in.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne den Migadu-Adminbereich und melde dich an."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre el panel de Migadu e inicia sesión."
+          }
+        }
+      }
+    },
+    "Open the domain's catch-all setting and choose exactly one mailbox.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne die Catch-all-Einstellung der Domain und wähle genau ein Postfach."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre el ajuste catch-all del dominio y elige exactamente un buzón."
+          }
+        }
+      }
+    },
+    "Open your account settings and choose API Keys.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne deine Kontoeinstellungen und wähle «API Keys»."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre los ajustes de tu cuenta y elige «API Keys»."
+          }
+        }
+      }
+    },
+    "Password": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passwort"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contraseña"
+          }
+        }
+      }
+    },
+    "Privacy policy": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datenschutzerklärung"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Política de privacidad"
+          }
+        }
+      }
+    },
+    "Problem": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Problem"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Problema"
+          }
+        }
+      }
+    },
+    "Protect the app": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App schützen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proteger la app"
+          }
+        }
+      }
+    },
+    "Questions": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fragen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preguntas"
+          }
+        }
+      }
+    },
+    "Read the GNU AGPLv3": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GNU AGPLv3 lesen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leer la GNU AGPLv3"
+          }
+        }
+      }
+    },
+    "Reading received mail…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empfangene Mails werden gelesen …"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leyendo el correo recibido…"
+          }
+        }
+      }
+    },
+    "Reads only mail headers, never the content": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liest nur Kopfzeilen, nie den Inhalt"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo lee los encabezados, nunca el contenido"
+          }
+        }
+      }
+    },
+    "Received mail": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empfangene Mails"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correo recibido"
+          }
+        }
+      }
+    },
+    "Recommended": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empfohlen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recomendado"
+          }
+        }
+      }
+    },
+    "Recommended, because the API key can change your whole Migadu account.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empfohlen, weil der API-Schlüssel dein ganzes Migadu-Konto ändern kann."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recomendado, porque la clave API puede cambiar toda tu cuenta de Migadu."
+          }
+        }
+      }
+    },
+    "Remove": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entfernen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitar"
+          }
+        }
+      }
+    },
+    "Remove %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ entfernen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitar %@"
+          }
+        }
+      }
+    },
+    "Remove login": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Login entfernen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar acceso"
+          }
+        }
+      }
+    },
+    "Remove this domain?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Domain entfernen?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Quitar este dominio?"
+          }
+        }
+      }
+    },
+    "Removes the saved list from this iPhone and loads it again. Nothing changes in Migadu.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entfernt die gespeicherte Liste von diesem iPhone und lädt sie neu. In Migadu ändert sich nichts."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina la lista guardada de este iPhone y la carga de nuevo. Nada cambia en Migadu."
+          }
+        }
+      }
+    },
+    "Replace API key": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API-Schlüssel ersetzen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reemplazar clave API"
+          }
+        }
+      }
+    },
+    "Restore settings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen wiederherstellen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar ajustes"
+          }
+        }
+      }
+    },
+    "Safari": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Safari"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Safari"
+          }
+        }
+      }
+    },
+    "Same address": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gleiche Adresse"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Misma dirección"
+          }
+        }
+      }
+    },
+    "Saved list from %@. Blocking is paused until Migadu answers.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gespeicherte Liste vom %@. Blockieren ist pausiert, bis Migadu antwortet."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lista guardada del %@. El bloqueo está en pausa hasta que Migadu responda."
+          }
+        }
+      }
+    },
+    "Saves your account email, domains, mailbox usernames, preferences and the end dates of blocks, so you can restore them on a new iPhone. Your API key and passwords never leave this iPhone. Turning this off deletes the copy from iCloud.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sichert deine Konto-E-Mail, Domains, Postfach-Benutzernamen, Einstellungen und die Enddaten von Blockierungen, damit du sie auf einem neuen iPhone wiederherstellen kannst. API-Schlüssel und Passwörter verlassen dieses iPhone nie. Beim Ausschalten wird die Kopie aus iCloud gelöscht."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guarda el correo de tu cuenta, los dominios, los usuarios de los buzones, las preferencias y las fechas de fin de los bloqueos para restaurarlos en un iPhone nuevo. La clave de API y las contraseñas nunca salen de este iPhone. Al desactivarlo, se borra la copia de iCloud."
+          }
+        }
+      }
+    },
+    "Security": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sicherheit"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seguridad"
+          }
+        }
+      }
+    },
+    "See which of your addresses receive mail, and block the ones you no longer want.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sieh, welche deiner Adressen Mails erhalten, und blockiere die, die du nicht mehr willst."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mira qué direcciones tuyas reciben correo y bloquea las que ya no quieras."
+          }
+        }
+      }
+    },
+    "Sender blocked": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Absender blockiert"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remitente bloqueado"
+          }
+        }
+      }
+    },
+    "Sender options": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Absender-Optionen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opciones del remitente"
+          }
+        }
+      }
+    },
+    "Set a passcode in iOS Settings to use the lock.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lege in den iOS-Einstellungen einen Code fest, um die Sperre zu nutzen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configura un código en los Ajustes de iOS para usar el bloqueo."
+          }
+        }
+      }
+    },
+    "Set up the catch-all": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Catch-all einrichten"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurar el catch-all"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
+          }
+        }
+      }
+    },
+    "Show mail to this address": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mails an diese Adresse anzeigen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar el correo a esta dirección"
+          }
+        }
+      }
+    },
+    "Showing mail from the last %lld months.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mails der letzten %lld Monate."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correo de los últimos %lld meses."
+          }
+        }
+      }
+    },
+    "Sign out": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abmelden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar sesión"
+          }
+        }
+      }
+    },
+    "Sign out in Settings to remove logins, settings and saved addresses from the iPhone. If you turned on iCloud, turn it off first to delete that copy too. Mail and blocks stay in your Migadu account.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Melde dich in den Einstellungen ab, um Zugangsdaten, Einstellungen und gespeicherte Adressen vom iPhone zu entfernen. Falls du iCloud eingeschaltet hast, schalte es zuerst aus, damit auch diese Kopie gelöscht wird. Mails und Blockierungen bleiben in deinem Migadu-Konto."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cierra sesión en Ajustes para eliminar del iPhone los accesos, los ajustes y las direcciones guardadas. Si activaste iCloud, desactívalo antes para borrar también esa copia. El correo y los bloqueos permanecen en tu cuenta de Migadu."
+          }
+        }
+      }
+    },
+    "Sign out?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abmelden?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Cerrar sesión?"
+          }
+        }
+      }
+    },
+    "Signed in as %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Angemeldet als %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sesión iniciada como %@"
+          }
+        }
+      }
+    },
+    "Skip for now": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vorerst überspringen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Omitir por ahora"
+          }
+        }
+      }
+    },
+    "Some blocks of %@ have ended but could not be removed yet. %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some blocks of %1$@ have ended but could not be removed yet. %2$@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einige Blockierungen von %1$@ sind abgelaufen, konnten aber noch nicht entfernt werden. %2$@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Algunos bloqueos de %1$@ han terminado, pero aún no se han podido quitar. %2$@"
+          }
+        }
+      }
+    },
+    "Sort": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sortieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordenar"
+          }
+        }
+      }
+    },
+    "Sort by": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sortieren nach"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordenar por"
+          }
+        }
+      }
+    },
+    "Start fresh": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neu beginnen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empezar de cero"
+          }
+        }
+      }
+    },
+    "Status": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado"
+          }
+        }
+      }
+    },
+    "Suggest address": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adresse vorschlagen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sugerir dirección"
+          }
+        }
+      }
+    },
+    "That didn't work": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das hat nicht geklappt"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No ha funcionado"
+          }
+        }
+      }
+    },
+    "The API key works.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der API-Schlüssel funktioniert."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La clave API funciona."
+          }
+        }
+      }
+    },
+    "The DNS lookup failed. Check your internet connection and try again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die DNS-Abfrage ist fehlgeschlagen. Prüfe deine Internetverbindung und versuche es erneut."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La consulta DNS ha fallado. Comprueba tu conexión a internet e inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "The Keychain could not be used (code %lld).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Schlüsselbund konnte nicht verwendet werden (Code %lld)."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo usar el llavero (código %lld)."
+          }
+        }
+      }
+    },
+    "The MX records don't point to Migadu, so mail to this domain does not arrive there.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die MX-Einträge zeigen nicht auf Migadu, darum kommen Mails an diese Domain dort nicht an."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los registros MX no apuntan a Migadu, así que el correo a este dominio no llega allí."
+          }
+        }
+      }
+    },
+    "The app does not understand part of Migadu's answer (%@). Check it in the admin panel.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die App versteht einen Teil der Antwort von Migadu nicht (%@). Prüfe es im Adminbereich."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La app no entiende parte de la respuesta de Migadu (%@). Compruébalo en el panel."
+          }
+        }
+      }
+    },
+    "The app has no server of its own, no ads, no analytics and no tracking.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die App hat keinen eigenen Server, keine Werbung, keine Analysedienste und kein Tracking."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La app no tiene servidor propio, ni anuncios, ni análisis, ni rastreo."
+          }
+        }
+      }
+    },
+    "The catch-all destination %@ is not a mailbox, so there is no denylist to change.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Catch-all-Ziel %@ ist kein Postfach, daher gibt es keine Sperrliste."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El destino catch-all %@ no es un buzón, así que no hay lista de bloqueo que cambiar."
+          }
+        }
+      }
+    },
+    "The default domain is selected first when you suggest or block an address.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Standard-Domain ist vorausgewählt, wenn du eine Adresse vorschlagen lässt oder blockierst."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El dominio predeterminado aparece seleccionado al sugerir o bloquear una dirección."
+          }
+        }
+      }
+    },
+    "The developer of AliasBlock receives no data from you.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Entwickler von AliasBlock erhält keine Daten von dir."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El desarrollador de AliasBlock no recibe ningún dato tuyo."
+          }
+        }
+      }
+    },
+    "The extension only knows your domain names, not your logins or mail. An address appears in AliasBlock once it has received mail.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Erweiterung kennt nur deine Domainnamen, nicht deine Zugangsdaten oder Mails. Eine Adresse erscheint in AliasBlock, sobald sie Mail erhalten hat."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La extensión solo conoce los nombres de tus dominios, no tus accesos ni tu correo. Una dirección aparece en AliasBlock cuando ha recibido correo."
+          }
+        }
+      }
+    },
+    "The key is stored only in this iPhone's Keychain. It can be replaced later, but never shown again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Schlüssel wird nur im Schlüsselbund dieses iPhones gespeichert. Du kannst ihn später ersetzen, aber nie wieder anzeigen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La clave se guarda solo en el llavero de este iPhone. Puedes reemplazarla más tarde, pero no volver a verla."
+          }
+        }
+      }
+    },
+    "The list starts with this order. The sort button in the list changes it until you close the app.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Liste startet mit dieser Reihenfolge. Die Sortiertaste in der Liste ändert sie, bis du die App schliesst."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La lista empieza con este orden. El botón de ordenar de la lista lo cambia hasta que cierres la app."
+          }
+        }
+      }
+    },
+    "The mail server can't be reached. Check your internet connection and try again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Mailserver ist nicht erreichbar. Prüfe deine Internetverbindung und versuche es erneut."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede conectar con el servidor de correo. Comprueba tu conexión e inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "The mail server could not list the received mail.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Mailserver konnte die empfangenen Mails nicht auflisten."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El servidor de correo no pudo mostrar el correo recibido."
+          }
+        }
+      }
+    },
+    "The mailbox login for %@ is deleted from this iPhone. Nothing changes in Migadu.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Postfach-Login für %@ wird von diesem iPhone gelöscht. In Migadu ändert sich nichts."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se eliminará de este iPhone el acceso al buzón de %@. Nada cambia en Migadu."
+          }
+        }
+      }
+    },
+    "The mailbox login was not accepted. Check the username and password.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Postfach-Login wurde nicht akzeptiert. Prüfe Benutzername und Passwort."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se aceptó el acceso al buzón. Comprueba el usuario y la contraseña."
+          }
+        }
+      }
+    },
+    "The subjects appear once the mailbox was read.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Betreffzeilen erscheinen, sobald das Postfach gelesen wurde."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los asuntos aparecerán cuando se haya leído el buzón."
+          }
+        }
+      }
+    },
+    "There is also mail for **%@**. Is it a domain alias of %@ in Migadu?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There is also mail for **%1$@**. Is it a domain alias of %2$@ in Migadu?"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Es gibt auch Mails an **%1$@**. Ist das in Migadu ein Domain-Alias von %2$@?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "También hay correo para **%1$@**. ¿Es un alias de dominio de %2$@ en Migadu?"
+          }
+        }
+      }
+    },
+    "This API key can't access all of your selected domains. Remove those domains first.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieser API-Schlüssel hat nicht auf alle ausgewählten Domains Zugriff. Entferne diese Domains zuerst."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta clave API no puede acceder a todos tus dominios seleccionados. Quita antes esos dominios."
+          }
+        }
+      }
+    },
+    "This account has no domains.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses Konto hat keine Domains."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta cuenta no tiene dominios."
+          }
+        }
+      }
+    },
+    "This domain has no catch-all mailbox, so there is no denylist to change.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Domain hat kein Catch-all-Postfach, daher gibt es keine Sperrliste."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este dominio no tiene buzón catch-all, así que no hay lista de bloqueo que cambiar."
+          }
+        }
+      }
+    },
+    "This domain has several catch-all destinations. Blocking only works with exactly one mailbox.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Domain hat mehrere Catch-all-Ziele. Blockieren funktioniert nur mit genau einem Postfach."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este dominio tiene varios destinos catch-all. El bloqueo solo funciona con exactamente un buzón."
+          }
+        }
+      }
+    },
+    "This removes your logins and settings from this iPhone. Blocked addresses stay blocked in Migadu, even those with an end date.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Logins und Einstellungen werden von diesem iPhone entfernt. Blockierte Adressen bleiben in Migadu blockiert, auch jene mit Enddatum."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se eliminarán tus accesos y ajustes de este iPhone. Las direcciones bloqueadas seguirán bloqueadas en Migadu, incluso las que tienen fecha de fin."
+          }
+        }
+      }
+    },
+    "To block one, open an address and use the menu next to a message.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um einen zu blockieren, öffne eine Adresse und nutze das Menü neben einer Nachricht."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para bloquear uno, abre una dirección y usa el menú junto a un mensaje."
+          }
+        }
+      }
+    },
+    "Try again": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erneut versuchen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reintentar"
+          }
+        }
+      }
+    },
+    "Try demo": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demo ausprobieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probar la demo"
+          }
+        }
+      }
+    },
+    "Turn on AliasBlock. Under All Websites, choose Allow, or keep Ask and allow each website once.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schalte AliasBlock ein. Wähle unter «Alle Websites» Erlauben, oder lass es auf Fragen und erlaube jede Website einmal."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa AliasBlock. En Todos los sitios web, elige Permitir, o deja Preguntar y permite cada sitio una vez."
+          }
+        }
+      }
+    },
+    "Turn on AliasBlock. Your password manager can stay on.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schalte AliasBlock ein. Dein Passwortmanager kann eingeschaltet bleiben."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa AliasBlock. Tu gestor de contraseñas puede seguir activado."
+          }
+        }
+      }
+    },
+    "Unblock": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Freigeben"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desbloquear"
+          }
+        }
+      }
+    },
+    "Unblock sender": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Absender freigeben"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desbloquear remitente"
+          }
+        }
+      }
+    },
+    "Unblocked %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ freigegeben"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ desbloqueada"
+          }
+        }
+      }
+    },
+    "Undo": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Widerrufen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deshacer"
+          }
+        }
+      }
+    },
+    "Unknown": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unbekannt"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desconocido"
+          }
+        }
+      }
+    },
+    "Unlock": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entsperren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desbloquear"
+          }
+        }
+      }
+    },
+    "Unlock AliasBlock": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AliasBlock entsperren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desbloquear AliasBlock"
+          }
+        }
+      }
+    },
+    "Use the support link on the app's App Store page.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nutze den Support-Link auf der App-Store-Seite der App."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa el enlace de soporte en la página de la app en el App Store."
+          }
+        }
+      }
+    },
+    "Used for new blocks. You can choose another time for each address. Once the time is over, the app unblocks the address the next time you open it.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gilt für neue Blockierungen. Du kannst für jede Adresse eine andere Dauer wählen. Nach Ablauf der Zeit hebt die App die Blockierung auf, sobald du sie das nächste Mal öffnest."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se usa para los bloqueos nuevos. Puedes elegir otra duración para cada dirección. Cuando pase el tiempo, la app desbloqueará la dirección la próxima vez que la abras."
+          }
+        }
+      }
+    },
+    "Used to read the headers of received mail, so the app can list the addresses you use.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Damit liest die App die Kopfzeilen empfangener Mails und listet die Adressen auf, die du verwendest."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se usa para leer los encabezados del correo recibido y mostrar las direcciones que usas."
+          }
+        }
+      }
+    },
+    "Username": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Benutzername"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usuario"
+          }
+        }
+      }
+    },
+    "Waiting for Migadu to confirm the current list.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warten, bis Migadu die aktuelle Liste bestätigt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esperando a que Migadu confirme la lista actual."
+          }
+        }
+      }
+    },
+    "What the app uses": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Was die App verwendet"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qué usa la app"
+          }
+        }
+      }
+    },
+    "When you sign up": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beim Registrieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Al registrarte"
+          }
+        }
+      }
+    },
+    "Where data goes": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wohin Daten gehen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adónde van los datos"
+          }
+        }
+      }
+    },
+    "Where do I find the API key?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wo finde ich den API-Schlüssel?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Dónde encuentro la clave API?"
+          }
+        }
+      }
+    },
+    "Without a login you can still block addresses by typing them, but the app can't find the ones you use.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ohne Login kannst du Adressen durch Eintippen blockieren, aber die App findet deine verwendeten Adressen nicht."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin acceso puedes bloquear direcciones escribiéndolas, pero la app no puede encontrar las que usas."
+          }
+        }
+      }
+    },
+    "Works in all apps. AliasBlock only inserts addresses and never sees your passwords.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funktioniert in allen Apps. AliasBlock fügt nur Adressen ein und sieht deine Passwörter nie."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funciona en todas las apps. AliasBlock solo inserta direcciones y nunca ve tus contraseñas."
+          }
+        }
+      }
+    },
+    "Works with your own Migadu account": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funktioniert mit deinem eigenen Migadu-Konto"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funciona con tu propia cuenta de Migadu"
+          }
+        }
+      }
+    },
+    "Yes, add it": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ja, hinzufügen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sí, añadirlo"
+          }
+        }
+      }
+    },
+    "You are using made-up demo data.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du verwendest erfundene Demodaten."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estás usando datos de demostración inventados."
+          }
+        }
+      }
+    },
+    "You can use it right away. It appears in the list once it receives mail.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du kannst sie sofort verwenden. Sie erscheint in der Liste, sobald sie Mails erhält."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puedes usarla de inmediato. Aparece en la lista cuando recibe correo."
+          }
+        }
+      }
+    },
+    "Your API key can change your whole Migadu account. With the lock on, nobody else can use the app when your iPhone is unlocked. You can change this later in Settings.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein API-Schlüssel kann dein ganzes Migadu-Konto ändern. Mit der Sperre kann niemand sonst die App nutzen, wenn dein iPhone entsperrt ist. Du kannst das später in den Einstellungen ändern."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu clave API puede cambiar toda tu cuenta de Migadu. Con el bloqueo, nadie más puede usar la app si tu iPhone está desbloqueado. Puedes cambiarlo después en Ajustes."
+          }
+        }
+      }
+    },
+    "Your account": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein Konto"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu cuenta"
+          }
+        }
+      }
+    },
+    "Your data goes only to Migadu, and to your iCloud if you want": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Daten gehen nur an Migadu und, wenn du willst, in deine iCloud"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tus datos solo van a Migadu y, si quieres, a tu iCloud"
+          }
+        }
+      }
+    },
+    "Your data stays between this iPhone and Migadu": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Daten bleiben zwischen diesem iPhone und Migadu"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tus datos se quedan entre este iPhone y Migadu"
+          }
+        }
+      }
+    },
+    "Your domains": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Domains"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tus dominios"
+          }
+        }
+      }
+    },
+    "Your settings for %@ were found.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Einstellungen für %@ wurden gefunden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se encontraron tus ajustes de %@."
+          }
+        }
+      }
+    },
+    "iCloud is not available. Check in iOS Settings that you are signed in to iCloud.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud ist nicht verfügbar. Prüfe in den iOS-Einstellungen, ob du bei iCloud angemeldet bist."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud no está disponible. Comprueba en los Ajustes de iOS que has iniciado sesión en iCloud."
+          }
+        }
+      }
+    },
+    "iOS warns that extensions can read web pages. AliasBlock only looks for the email field you tap, and saves and sends nothing. If the button does not appear, open AliasBlock from Safari's page menu to copy an address.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS warnt, dass Erweiterungen Webseiten lesen können. AliasBlock sucht nur nach dem E-Mail-Feld, auf das du tippst, und speichert und sendet nichts. Erscheint die Taste nicht, öffne AliasBlock im Seitenmenü von Safari, um eine Adresse zu kopieren."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS avisa de que las extensiones pueden leer páginas web. AliasBlock solo busca el campo de correo que tocas, y no guarda ni envía nada. Si el botón no aparece, abre AliasBlock en el menú de página de Safari para copiar una dirección."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+
+# Xcode: personal settings and build output
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcresult
+*.xcarchive
+*.ipa
+*.dSYM/
+*.dSYM.zip
+
+# Swift Package Manager
+# Package.resolved is committed on purpose: it pins the exact package versions.
+.build/
+.swiftpm/
+
+# Python (scripts/)
+__pycache__/
+*.pyc
+
+# Signing files and secrets: never commit these
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+.env
+.env.*
+
+# Scratch files
+tmp/
+
+# Personal Claude Code settings
+.claude/settings.local.json

@@ -1,0 +1,20 @@
+{
+  "description": {
+    "message": "Schlägt bei der Registrierung eine Adresse auf deiner eigenen Domain vor."
+  },
+  "suggest": {
+    "message": "Adresse vorschlagen"
+  },
+  "domain": {
+    "message": "Domain"
+  },
+  "tapToCopy": {
+    "message": "Tippe auf eine Adresse, um sie zu kopieren."
+  },
+  "copied": {
+    "message": "Kopiert"
+  },
+  "setup": {
+    "message": "Öffne zuerst AliasBlock und verbinde Migadu."
+  }
+}

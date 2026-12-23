@@ -1,0 +1,644 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1B0C0000000000000000001 /* SwiftMail in Frameworks */ = {isa = PBXBuildFile; productRef = A1B0C0000000000000000002 /* SwiftMail */; };
+		A1B0C0000000000000000031 /* SafariExtension.appex in Embed Extensions */ = {isa = PBXBuildFile; fileRef = A1B0C0000000000000000032 /* SafariExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A1B0C0000000000000000041 /* AutoFillExtension.appex in Embed Extensions */ = {isa = PBXBuildFile; fileRef = A1B0C0000000000000000042 /* AutoFillExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A1B0C0000000000000000009 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1B0C000000000000000000A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A1B0C000000000000000000B;
+			remoteInfo = AliasBlock;
+		};
+		A1B0C0000000000000000033 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1B0C000000000000000000A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A1B0C0000000000000000035;
+			remoteInfo = SafariExtension;
+		};
+		A1B0C0000000000000000043 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1B0C000000000000000000A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A1B0C0000000000000000045;
+			remoteInfo = AutoFillExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A1B0C0000000000000000021 /* Embed Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A1B0C0000000000000000031 /* SafariExtension.appex in Embed Extensions */,
+				A1B0C0000000000000000041 /* AutoFillExtension.appex in Embed Extensions */,
+			);
+			name = "Embed Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A1B0C0000000000000000003 /* AliasBlock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AliasBlock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B0C0000000000000000004 /* AliasBlockTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AliasBlockTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B0C0000000000000000032 /* SafariExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SafariExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B0C0000000000000000042 /* AutoFillExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AutoFillExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A1B0C0000000000000000005 /* AliasBlock */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AliasBlock;
+			sourceTree = "<group>";
+		};
+		A1B0C0000000000000000006 /* AliasBlockTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AliasBlockTests;
+			sourceTree = "<group>";
+		};
+		A1B0C0000000000000000020 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		A1B0C0000000000000000030 /* SafariExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			explicitFolders = (
+				Resources/_locales,
+				Resources/images,
+			);
+			path = SafariExtension;
+			sourceTree = "<group>";
+		};
+		A1B0C0000000000000000040 /* AutoFillExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AutoFillExtension;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1B0C000000000000000000F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B0C0000000000000000001 /* SwiftMail in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B0C0000000000000000012 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B0C0000000000000000037 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B0C0000000000000000047 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A1B0C0000000000000000007 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1B0C0000000000000000003 /* AliasBlock.app */,
+				A1B0C0000000000000000004 /* AliasBlockTests.xctest */,
+				A1B0C0000000000000000032 /* SafariExtension.appex */,
+				A1B0C0000000000000000042 /* AutoFillExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A1B0C0000000000000000008 = {
+			isa = PBXGroup;
+			children = (
+				A1B0C0000000000000000005 /* AliasBlock */,
+				A1B0C0000000000000000020 /* Shared */,
+				A1B0C0000000000000000030 /* SafariExtension */,
+				A1B0C0000000000000000040 /* AutoFillExtension */,
+				A1B0C0000000000000000006 /* AliasBlockTests */,
+				A1B0C0000000000000000007 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1B0C000000000000000000B /* AliasBlock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B0C0000000000000000013 /* Build configuration list for PBXNativeTarget "AliasBlock" */;
+			buildPhases = (
+				A1B0C000000000000000000D /* Sources */,
+				A1B0C000000000000000000F /* Frameworks */,
+				A1B0C000000000000000000E /* Resources */,
+				A1B0C0000000000000000021 /* Embed Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A1B0C0000000000000000034 /* PBXTargetDependency */,
+				A1B0C0000000000000000044 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A1B0C0000000000000000005 /* AliasBlock */,
+				A1B0C0000000000000000020 /* Shared */,
+			);
+			name = AliasBlock;
+			packageProductDependencies = (
+				A1B0C0000000000000000002 /* SwiftMail */,
+			);
+			productName = AliasBlock;
+			productReference = A1B0C0000000000000000003 /* AliasBlock.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A1B0C0000000000000000014 /* AliasBlockTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B0C0000000000000000015 /* Build configuration list for PBXNativeTarget "AliasBlockTests" */;
+			buildPhases = (
+				A1B0C0000000000000000010 /* Sources */,
+				A1B0C0000000000000000012 /* Frameworks */,
+				A1B0C0000000000000000011 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A1B0C000000000000000000C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A1B0C0000000000000000006 /* AliasBlockTests */,
+			);
+			name = AliasBlockTests;
+			productName = AliasBlockTests;
+			productReference = A1B0C0000000000000000004 /* AliasBlockTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A1B0C0000000000000000035 /* SafariExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B0C0000000000000000039 /* Build configuration list for PBXNativeTarget "SafariExtension" */;
+			buildPhases = (
+				A1B0C0000000000000000036 /* Sources */,
+				A1B0C0000000000000000037 /* Frameworks */,
+				A1B0C0000000000000000038 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A1B0C0000000000000000020 /* Shared */,
+				A1B0C0000000000000000030 /* SafariExtension */,
+			);
+			name = SafariExtension;
+			productName = SafariExtension;
+			productReference = A1B0C0000000000000000032 /* SafariExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A1B0C0000000000000000045 /* AutoFillExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B0C0000000000000000049 /* Build configuration list for PBXNativeTarget "AutoFillExtension" */;
+			buildPhases = (
+				A1B0C0000000000000000046 /* Sources */,
+				A1B0C0000000000000000047 /* Frameworks */,
+				A1B0C0000000000000000048 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A1B0C0000000000000000020 /* Shared */,
+				A1B0C0000000000000000040 /* AutoFillExtension */,
+			);
+			name = AutoFillExtension;
+			productName = AutoFillExtension;
+			productReference = A1B0C0000000000000000042 /* AutoFillExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1B0C000000000000000000A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					A1B0C0000000000000000014 = {
+						TestTargetID = A1B0C000000000000000000B;
+					};
+				};
+			};
+			buildConfigurationList = A1B0C0000000000000000016 /* Build configuration list for PBXProject "AliasBlock" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				de,
+				es,
+			);
+			mainGroup = A1B0C0000000000000000008;
+			packageReferences = (
+				A1B0C0000000000000000017 /* XCRemoteSwiftPackageReference "SwiftMail" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A1B0C0000000000000000007 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1B0C000000000000000000B /* AliasBlock */,
+				A1B0C0000000000000000035 /* SafariExtension */,
+				A1B0C0000000000000000045 /* AutoFillExtension */,
+				A1B0C0000000000000000014 /* AliasBlockTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1B0C000000000000000000E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B0C0000000000000000011 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B0C0000000000000000038 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B0C0000000000000000048 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1B0C000000000000000000D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B0C0000000000000000010 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B0C0000000000000000036 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B0C0000000000000000046 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A1B0C000000000000000000C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A1B0C000000000000000000B /* AliasBlock */;
+			targetProxy = A1B0C0000000000000000009 /* PBXContainerItemProxy */;
+		};
+		A1B0C0000000000000000034 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A1B0C0000000000000000035 /* SafariExtension */;
+			targetProxy = A1B0C0000000000000000033 /* PBXContainerItemProxy */;
+		};
+		A1B0C0000000000000000044 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A1B0C0000000000000000045 /* AutoFillExtension */;
+			targetProxy = A1B0C0000000000000000043 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A1B0C0000000000000000018 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A1B0C0000000000000000019 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A1B0C000000000000000001A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/AliasBlock.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = "Config/AliasBlock-AutoFill.entitlements";
+				"EXCLUDED_SOURCE_FILE_NAMES[sdk=iphoneos*]" = AutoFillExtension.appex;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = HE8FQLBGS8;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = AliasBlock;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Unlocks the app when you turn on the Face ID lock.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.mattiamueggler.aliasblock;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		A1B0C000000000000000001B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/AliasBlock.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = "Config/AliasBlock-AutoFill.entitlements";
+				"EXCLUDED_SOURCE_FILE_NAMES[sdk=iphoneos*]" = AutoFillExtension.appex;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = HE8FQLBGS8;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = AliasBlock;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Unlocks the app when you turn on the Face ID lock.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.mattiamueggler.aliasblock;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		A1B0C000000000000000001C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = ch.mattiamueggler.aliasblock.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AliasBlock.app/AliasBlock";
+			};
+			name = Debug;
+		};
+		A1B0C000000000000000001D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = ch.mattiamueggler.aliasblock.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AliasBlock.app/AliasBlock";
+			};
+			name = Release;
+		};
+		A1B0C000000000000000003A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/SafariExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = HE8FQLBGS8;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/SafariExtension-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = AliasBlock;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.mattiamueggler.aliasblock.safari;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		A1B0C000000000000000003B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/SafariExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = HE8FQLBGS8;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/SafariExtension-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = AliasBlock;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.mattiamueggler.aliasblock.safari;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		A1B0C000000000000000004A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				"CODE_SIGNING_ALLOWED[sdk=iphoneos*]" = NO;
+				CODE_SIGN_ENTITLEMENTS = Config/AutoFillExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = HE8FQLBGS8;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/AutoFillExtension-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = AliasBlock;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.mattiamueggler.aliasblock.autofill;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		A1B0C000000000000000004B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				"CODE_SIGNING_ALLOWED[sdk=iphoneos*]" = NO;
+				CODE_SIGN_ENTITLEMENTS = Config/AutoFillExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = HE8FQLBGS8;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/AutoFillExtension-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = AliasBlock;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.mattiamueggler.aliasblock.autofill;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1B0C0000000000000000013 /* Build configuration list for PBXNativeTarget "AliasBlock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B0C000000000000000001A /* Debug */,
+				A1B0C000000000000000001B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B0C0000000000000000015 /* Build configuration list for PBXNativeTarget "AliasBlockTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B0C000000000000000001C /* Debug */,
+				A1B0C000000000000000001D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B0C0000000000000000016 /* Build configuration list for PBXProject "AliasBlock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B0C0000000000000000018 /* Debug */,
+				A1B0C0000000000000000019 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B0C0000000000000000039 /* Build configuration list for PBXNativeTarget "SafariExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B0C000000000000000003A /* Debug */,
+				A1B0C000000000000000003B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B0C0000000000000000049 /* Build configuration list for PBXNativeTarget "AutoFillExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B0C000000000000000004A /* Debug */,
+				A1B0C000000000000000004B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A1B0C0000000000000000017 /* XCRemoteSwiftPackageReference "SwiftMail" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Cocoanetics/SwiftMail";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = 1.19.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A1B0C0000000000000000002 /* SwiftMail */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B0C0000000000000000017 /* XCRemoteSwiftPackageReference "SwiftMail" */;
+			productName = SwiftMail;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A1B0C000000000000000000A /* Project object */;
+}

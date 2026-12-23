@@ -1,0 +1,20 @@
+{
+  "description": {
+    "message": "Suggests an address on your own domain when you sign up."
+  },
+  "suggest": {
+    "message": "Suggest address"
+  },
+  "domain": {
+    "message": "Domain"
+  },
+  "tapToCopy": {
+    "message": "Tap an address to copy it."
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "setup": {
+    "message": "Open AliasBlock and connect Migadu first."
+  }
+}
