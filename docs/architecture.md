@@ -15,7 +15,7 @@ Screens never talk to a server directly. `Core` only knows protocols such as `Mi
 | `AppState` | Decides between setup and main screens |
 | `Workspace` | The connected account and its settings |
 | `AddressBook` | The address list: refresh, search, block, unblock |
-| `BlockingService` | Changes the denylist safely |
+| `BlockingService` | Blocks and unblocks addresses and senders safely |
 | `AddressScanner` | Turns received messages into a list of addresses |
 | `HealthChecker` | Collects the state of a domain |
 | `AliasDNSCheck` | Looks up the DNS records of alias domains, because Migadu's diagnostics refuse them |
@@ -24,26 +24,37 @@ Screens never talk to a server directly. `Core` only knows protocols such as `Mi
 
 ## How blocking works
 
-Migadu can only replace the whole denylist, so a mistake could delete existing blocks. Every change therefore:
+A blocked address is an **internal alias** with the same name on the main domain. Its only destination is the catch-all mailbox. The [README](../README.md#how-it-works) shows the flow as a chart.
 
-1. finds the domain's catch-all mailbox,
-2. reads its current denylist, and stops if that fails or the field is missing,
-3. changes one address (in all its spellings, see below) and keeps all other entries exactly as they are,
-4. sends the list and reads it again to confirm.
+- **Why an alias:** an address that exists should take priority over the catch-all, and Migadu's [API guide](https://www.migadu.com/api) says about internal aliases that "no external messages would be accepted". The mail is therefore refused before any mailbox or forwarding. This is not confirmed with real mail yet.
+- **Why not the recipient denylist:** earlier versions used it. The admin panel says it compares the "To" header and drops mail silently, without a bounce. In December 2026, mail to a blocked address still arrived through the mailbox's forwarding.
+- **Limit:** internal aliases still accept mail sent through Migadu's own servers, so another Migadu customer may get through.
 
-Changes run one after another. Migadu offers no protection against two devices writing at the same moment, so a change made in the admin panel between steps 2 and 4 could be lost.
+Blocking runs these steps:
+
+1. Find the domain's catch-all mailbox and read its settings and all aliases. Stop if anything fails.
+2. Refuse if the address is a real mailbox, identity or normal alias.
+3. Create the internal alias.
+4. Read the aliases again. If Migadu did not make it internal, delete it, because it would deliver mail.
+
+`MigaduAlias.isBlock` decides what counts as a block: internal, with the catch-all mailbox as the only destination. Only such aliases are ever deleted. An alias like that made in the admin panel counts as a block too.
+
+### Blocks from earlier versions
+
+`moveOldBlocks` runs on a refresh. It replaces each address on the recipient denylist with an internal alias, and removes the entry only after Migadu confirmed the alias. Patterns such as `spam-*` and addresses in use stay on the denylist.
 
 ## Blocked senders
 
-Blocking a sender keeps the address active. It uses the mailbox's `sender_denylist` with the same steps as above.
+Blocking a sender keeps the address active. It uses the mailbox's `sender_denylist`. Migadu can only replace the whole list, so every change reads it, changes one entry, sends it back and reads it again. A change made in the admin panel at the same moment could be lost.
 
 - The list belongs to the mailbox, so it applies to every address of the domain.
-- Migadu does not document whether it compares the visible "From" address or the technical envelope sender, nor whether it bounces such mail or files it as spam.
+- It may not stop mail that the mailbox forwards, like the recipient denylist.
+- Migadu's documentation does not say whether it compares the visible "From" address or the technical envelope sender.
 - Sender blocks have no end date.
 
 ## Timed blocks
 
-Migadu's denylist has no end dates. `BlockTimer` remembers them in the app, and `AddressBook` unblocks expired addresses on a refresh.
+`BlockTimer` remembers end dates in the app, and `AddressBook` unblocks expired addresses on a refresh.
 
 - There is no background work, so a block ends the next time the app is opened after its time is over.
 - Blocked addresses without a timer never end. That includes every block made in the admin panel.
@@ -61,7 +72,7 @@ Migadu can give a domain more names. It [rewrites](https://migadu.com/guides/dom
 
 - Migadu's API does not list alias domains, so the user adds them under Settings → the domain. `AddressScanner` suggests sibling domains it finds in the mail.
 - The list shows the spelling the mail was sent to.
-- Blocking writes every spelling, because Migadu does not document which one it compares with the denylist.
+- Blocking creates one alias on the main domain. Because of the rewriting it should cover every spelling.
 
 ## Address suggestions outside the app
 
@@ -74,7 +85,7 @@ Two extensions suggest addresses while the user signs up somewhere. They share `
 ## Rules worth keeping
 
 - Migadu decides what is blocked. The saved list is only a cache.
-- Only the catch-all mailbox's `recipient_denylist` and `sender_denylist` are ever written.
+- The app writes only blocking aliases and the catch-all mailbox's two denylists. It never changes other aliases, mailboxes or forwardings.
 - Subjects are shown but never saved, because they can contain login codes.
 - Mail bodies are never read, and messages are never marked as read.
 - `Secret` hides keys and passwords from logs. `reveal()` belongs only in the code that signs in.

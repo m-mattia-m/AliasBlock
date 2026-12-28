@@ -3261,22 +3261,6 @@
         }
       }
     },
-    "The catch-all destination %@ is not a mailbox, so there is no denylist to change.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Das Catch-all-Ziel %@ ist kein Postfach, daher gibt es keine Sperrliste."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El destino catch-all %@ no es un buzón, así que no hay lista de bloqueo que cambiar."
-          }
-        }
-      }
-    },
     "The default domain is selected first when you suggest or block an address.": {
       "localizations": {
         "de": {
@@ -3487,22 +3471,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Esta cuenta no tiene dominios."
-          }
-        }
-      }
-    },
-    "This domain has no catch-all mailbox, so there is no denylist to change.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Diese Domain hat kein Catch-all-Postfach, daher gibt es keine Sperrliste."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Este dominio no tiene buzón catch-all, así que no hay lista de bloqueo que cambiar."
           }
         }
       }
@@ -4095,6 +4063,60 @@
           "stringUnit": {
             "state": "translated",
             "value": "iOS avisa de que las extensiones pueden leer páginas web. AliasBlock solo busca el campo de correo que tocas, y no guarda ni envía nada. Si el botón no aparece, abre AliasBlock en el menú de página de Safari para copiar una dirección."
+          }
+        }
+      }
+    },
+    "The catch-all destination %@ is not a mailbox, so nothing can be blocked here.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Catch-all-Ziel %@ ist kein Postfach, daher kann hier nichts blockiert werden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El destino catch-all %@ no es un buzón, así que aquí no se puede bloquear nada."
+          }
+        }
+      }
+    },
+    "This domain has no catch-all mailbox, so nothing can be blocked here.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Domain hat kein Catch-all-Postfach, daher kann hier nichts blockiert werden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este dominio no tiene buzón catch-all, así que aquí no se puede bloquear nada."
+          }
+        }
+      }
+    },
+    "Some older blocks of %@ don't work reliably yet, because they could not be renewed. %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some older blocks of %1$@ don't work reliably yet, because they could not be renewed. %2$@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einige ältere Blockierungen von %1$@ wirken noch nicht zuverlässig, weil sie nicht erneuert werden konnten. %2$@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Algunos bloqueos antiguos de %1$@ aún no funcionan de forma fiable porque no se pudieron renovar. %2$@"
           }
         }
       }

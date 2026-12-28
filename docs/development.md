@@ -34,7 +34,7 @@ python3 scripts/check_migadu.py headers apps.example.com
 python3 scripts/check_migadu.py blocking apps.example.com
 ```
 
-`inspect` and `headers` only read. `blocking` blocks a throwaway address, waits while you send it an email, and unblocks it again.
+`inspect` and `headers` only read. `blocking` creates an internal alias, waits while you send it an email, and deletes it again.
 
 ## Update the licenses
 

@@ -54,10 +54,6 @@ class Migadu:
         # A missing field raises KeyError on purpose: it must never be treated as an empty list.
         return as_list(self.request("GET", "domains", domain, "mailboxes", local_part)["recipient_denylist"])
 
-    def save_denylist(self, mailbox, entries):
-        domain, local_part = mailbox
-        self.request("PUT", "domains", domain, "mailboxes", local_part, body={"recipient_denylist": entries})
-
 
 def as_list(value):
     """Migadu documents lists as "Array or CSV String"."""
@@ -83,32 +79,27 @@ def inspect(domain):
     print(json.dumps(migadu.request("GET", "domains", domain, "diagnostics"), indent=2))
     mailbox = migadu.catch_all_mailbox(domain)
     print(f"\nCatch-all mailbox: {mailbox[1]}@{mailbox[0]}")
-    print(f"Blocked addresses on it: {len(migadu.denylist(mailbox))}")
+    print(f"Addresses on its recipient denylist: {len(migadu.denylist(mailbox))}")
 
 
 def blocking(domain):
     migadu = Migadu()
-    mailbox = migadu.catch_all_mailbox(domain)
-    before = migadu.denylist(mailbox)
-    address = f"aliasblock-test-{secrets.token_hex(3)}@{domain}"
-    print(f"\nThis adds {address} to the denylist of {mailbox[1]}@{mailbox[0]} and removes it at the end.")
-    print(f"The {len(before)} existing entries are kept.")
+    mailbox_domain, mailbox = migadu.catch_all_mailbox(domain)
+    name = f"aliasblock-test-{secrets.token_hex(3)}"
+    print(f"\nThis creates the internal alias {name}@{domain} and deletes it at the end.")
     if input("Type yes to continue: ").strip().lower() != "yes":
         return
+    migadu.request("POST", "domains", domain, "aliases", body={
+        "local_part": name, "destinations": f"{mailbox}@{mailbox_domain}", "is_internal": "true"})
     try:
-        migadu.save_denylist(mailbox, before + [address])
-        after = migadu.denylist(mailbox)
-        print("\nMigadu saved the entry:", "yes" if address in after else "NO")
-        print("Existing entries are still there:", "yes" if set(before) <= set(after) else "NO")
-        print(f"\nNow send an email to {address} from another provider, for example Gmail.")
-        print("Expected: a bounce within a few minutes, and nothing in the catch-all mailbox.")
-        input("Press Return when you have seen the result. The address is then unblocked. ")
+        alias = migadu.request("GET", "domains", domain, "aliases", name)
+        print("\nMigadu made the alias internal:", "yes" if alias.get("is_internal") is True else "NO")
+        print(f"\nNow send an email to {name}@{domain} from another provider, for example Gmail.")
+        print("Expected: an error message to the sender, and nothing in the catch-all mailbox or your main inbox.")
+        input("Press Return when you have seen the result. The alias is then deleted. ")
     finally:
-        # Reads the list again, so entries added in the meantime are kept.
-        current = migadu.denylist(mailbox)
-        migadu.save_denylist(mailbox, [entry for entry in current if entry.lower() != address])
-        removed = address not in migadu.denylist(mailbox)
-        print("Test address removed:", "yes" if removed else f"NO. Remove {address} in the admin panel.")
+        migadu.request("DELETE", "domains", domain, "aliases", name)
+        print("Test alias deleted.")
 
 
 def headers(domain):

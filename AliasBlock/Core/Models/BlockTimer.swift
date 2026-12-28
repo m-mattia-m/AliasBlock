@@ -30,7 +30,7 @@ enum BlockDuration: String, Codable, CaseIterable, Sendable {
 
 /// Remembers when a block ends.
 ///
-/// Migadu's denylist has no end dates, so only this app knows them. A blocked address without
+/// Only this app knows the end dates. They are not stored in Migadu. A blocked address without
 /// a timer, for example one blocked in the admin panel, stays blocked.
 struct BlockTimer: Codable, Hashable, Sendable {
     /// In its main spelling, see `DomainNames`.

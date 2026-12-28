@@ -4,11 +4,11 @@ import Foundation
 actor DemoMigaduAPI: MigaduAPI {
     private var domainList: [MigaduDomain]
     private var mailboxList: [MigaduMailbox]
-    private let aliasList: [EmailAddress]
+    private var aliasList: [MigaduAlias]
     /// When set, every request fails with this error.
     private var failure: MigaduError?
 
-    init(domains: [MigaduDomain], mailboxes: [MigaduMailbox], aliases: [EmailAddress] = []) {
+    init(domains: [MigaduDomain], mailboxes: [MigaduMailbox], aliases: [MigaduAlias] = []) {
         domainList = domains
         mailboxList = mailboxes
         aliasList = aliases
@@ -44,9 +44,21 @@ actor DemoMigaduAPI: MigaduAPI {
         return mailbox
     }
 
-    func aliases(in domain: String) async throws -> [EmailAddress] {
+    func aliases(in domain: String) async throws -> [MigaduAlias] {
         try check()
-        return aliasList.filter { $0.domain == domain }
+        return aliasList.filter { $0.address.domain == domain }
+    }
+
+    func createInternalAlias(_ address: EmailAddress, destination: EmailAddress) async throws {
+        try check()
+        guard !aliasList.contains(where: { $0.address == address }) else { throw MigaduError.rejected(status: 400) }
+        aliasList.append(MigaduAlias(address: address, destinations: [destination.description], isInternal: true))
+    }
+
+    func deleteAlias(_ address: EmailAddress) async throws {
+        try check()
+        guard aliasList.contains(where: { $0.address == address }) else { throw MigaduError.notFound }
+        aliasList.removeAll { $0.address == address }
     }
 
     func updateRecipientDenylist(_ entries: [String], of mailbox: EmailAddress) async throws {

@@ -71,13 +71,34 @@ struct MigaduMailbox: Decodable, Hashable, Sendable {
     }
 }
 
-struct MigaduAlias: Decodable, Sendable {
+struct MigaduAlias: Decodable, Hashable, Sendable {
     let address: EmailAddress
+    let destinations: [String]
+    /// Internal aliases accept no mail from outside Migadu.
+    let isInternal: Bool
 
-    enum CodingKeys: String, CodingKey { case address }
+    enum CodingKeys: String, CodingKey {
+        case address, destinations
+        case isInternal = "is_internal"
+    }
+
+    init(address: EmailAddress, destinations: [String] = [], isInternal: Bool = false) {
+        self.address = address
+        self.destinations = destinations
+        self.isInternal = isInternal
+    }
 
     init(from decoder: any Decoder) throws {
-        address = try decoder.container(keyedBy: CodingKeys.self).decodeAddress(forKey: .address)
+        let values = try decoder.container(keyedBy: CodingKeys.self)
+        address = try values.decodeAddress(forKey: .address)
+        destinations = try values.decodeIfPresent(TextList.self, forKey: .destinations)?.items ?? []
+        // Without a clear "yes" it counts as a normal alias, which the app never changes.
+        isInternal = try values.decodeIfPresent(Bool.self, forKey: .isInternal) ?? false
+    }
+
+    /// Whether this alias blocks its address: it is internal and points only to the catch-all mailbox.
+    func isBlock(for catchAll: EmailAddress) -> Bool {
+        isInternal && destinations.map { EmailAddress($0, defaultDomain: address.domain) } == [catchAll]
     }
 }
 

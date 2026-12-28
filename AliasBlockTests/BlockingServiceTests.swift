@@ -9,43 +9,83 @@ struct BlockingServiceTests {
     private let domain = DomainNames(main: "example.com")
     private let withAlias = DomainNames(main: "example.com", aliases: ["e.example.net"])
 
-    private func makeAPI(denylist: [String] = [], catchAll: [String] = ["catchall@example.com"]) -> DemoMigaduAPI {
+    private func makeAPI(denylist: [String] = [], catchAll: [String] = ["catchall@example.com"], aliases: [MigaduAlias]? = nil) -> DemoMigaduAPI {
         DemoMigaduAPI(
             domains: [MigaduDomain(name: "example.com", catchAllDestinations: catchAll)],
             mailboxes: [MigaduMailbox(address: mailbox, recipientDenylist: denylist)],
-            aliases: [EmailAddress("info@example.com")!]
+            aliases: aliases ?? [info]
         )
     }
 
-    @Test func blockingKeepsExistingEntriesExactlyAsTheyWere() async throws {
-        let api = makeAPI(denylist: ["Old@Example.com", "spam-*@example.com", "not an address"])
-        let blocked = try await BlockingService(api: api).block(shop, in: domain)
-        #expect(blocked.contains(shop))
-        #expect(try await api.mailbox(mailbox).recipientDenylist == ["Old@Example.com", "spam-*@example.com", "not an address", "shop@example.com"])
-    }
+    private func aliases(_ api: DemoMigaduAPI) async throws -> [MigaduAlias] { try await api.aliases(in: "example.com") }
+    private var info: MigaduAlias { MigaduAlias(address: EmailAddress("info@example.com")!, destinations: ["catchall@example.com"]) }
+    private var shopBlock: MigaduAlias { MigaduAlias(address: shop, destinations: ["catchall@example.com"], isInternal: true) }
 
-    @Test func blockingTwiceAddsOneEntry() async throws {
-        let api = makeAPI(denylist: ["SHOP@example.com"])
-        _ = try await BlockingService(api: api).block(shop, in: domain)
-        #expect(try await api.mailbox(mailbox).recipientDenylist == ["SHOP@example.com"])
+    @Test func blockingCreatesOneInternalAlias() async throws {
+        let api = makeAPI(denylist: ["spam-*@example.com"])
+        let service = BlockingService(api: api)
+        #expect(try await service.block(shop, in: domain).contains(shop))
+        _ = try await service.block(shop, in: domain)
+        #expect(try await aliases(api) == [info, shopBlock])
+        #expect(try await api.mailbox(mailbox).recipientDenylist == ["spam-*@example.com"])
     }
 
     @Test func unblockingRemovesOnlyThatAddress() async throws {
         let api = makeAPI(denylist: ["Shop@example.com", "other@example.com"])
-        let blocked = try await BlockingService(api: api).unblock(shop, in: domain)
-        #expect(blocked == [EmailAddress("other@example.com")!])
+        let service = BlockingService(api: api)
+        _ = try await service.block(shop, in: domain)
+        #expect(try await service.unblock(shop, in: domain) == [EmailAddress("other@example.com")!])
+        #expect(try await aliases(api) == [info])
+        #expect(try await api.mailbox(mailbox).recipientDenylist == ["other@example.com"])
     }
 
-    @Test func blockingCoversEveryDomainName() async throws {
-        let api = makeAPI(denylist: ["old@example.com"])
+    @Test func anAliasDomainIsBlockedOnTheMainDomain() async throws {
+        let api = makeAPI()
         let service = BlockingService(api: api)
-        let viaAlias = EmailAddress("shop@e.example.net")!
+        #expect(try await service.block(EmailAddress("shop@e.example.net")!, in: withAlias) == [shop])
+        #expect(try await aliases(api) == [info, shopBlock])
+        #expect(try await service.unblock(shop, in: withAlias).isEmpty)
+    }
 
-        #expect(try await service.block(viaAlias, in: withAlias) == [shop, EmailAddress("old@example.com")!])
-        #expect(try await api.mailbox(mailbox).recipientDenylist == ["old@example.com", "shop@example.com", "shop@e.example.net"])
+    /// Unblocking deletes an alias, so the user's own aliases must never look like blocks.
+    @Test(arguments: [
+        MigaduAlias(address: EmailAddress("team@example.com")!, destinations: ["catchall@example.com"]),
+        MigaduAlias(address: EmailAddress("team@example.com")!, destinations: ["boss@example.com"], isInternal: true),
+        MigaduAlias(address: EmailAddress("team@example.com")!, destinations: ["catchall@example.com", "boss@example.com"], isInternal: true),
+    ])
+    func neverTouchesOtherAliases(own: MigaduAlias) async throws {
+        let api = makeAPI(aliases: [own])
+        let service = BlockingService(api: api)
+        #expect(try await service.status(of: domain).blocked.isEmpty)
+        await #expect(throws: BlockingError.addressInUse(own.address)) { try await service.block(own.address, in: domain) }
+        _ = try await service.unblock(own.address, in: domain)
+        #expect(try await aliases(api) == [own])
+    }
 
-        _ = try await service.unblock(shop, in: withAlias)
-        #expect(try await api.mailbox(mailbox).recipientDenylist == ["old@example.com"])
+    @Test func movesOldBlocksAndKeepsOtherEntries() async throws {
+        let api = makeAPI(denylist: ["Shop@example.com", "shop@e.example.net", "spam-*@example.com", "info@example.com", "x@other.example"])
+        let service = BlockingService(api: api)
+        #expect(try await service.status(of: withAlias).oldBlocks == [shop])
+        #expect(try await service.moveOldBlocks(in: withAlias).contains(shop))
+        #expect(try await aliases(api) == [info, shopBlock])
+        #expect(try await api.mailbox(mailbox).recipientDenylist == ["spam-*@example.com", "info@example.com", "x@other.example"])
+        #expect(try await service.status(of: withAlias).oldBlocks.isEmpty)
+    }
+
+    @Test func keepsTheOldBlockWhenTheAliasIsNotConfirmed() async throws {
+        let base = makeAPI(denylist: ["shop@example.com"])
+        let api = UnreliableAPI(base: base, ignoresWrites: true)
+        await #expect(throws: BlockingError.notConfirmed) { try await BlockingService(api: api).moveOldBlocks(in: domain) }
+        #expect(await api.writeCount == 1)
+        #expect(try await base.mailbox(mailbox).recipientDenylist == ["shop@example.com"])
+    }
+
+    /// A normal alias would deliver the mail instead of refusing it.
+    @Test func removesAnAliasThatMigaduDidNotMakeInternal() async throws {
+        let base = makeAPI()
+        let api = UnreliableAPI(base: base, forgetsInternal: true)
+        await #expect(throws: BlockingError.notConfirmed) { try await BlockingService(api: api).block(shop, in: domain) }
+        #expect(try await aliases(base) == [info])
     }
 
     @Test func refusesARealMailboxOnAnAliasDomain() async throws {
@@ -69,7 +109,7 @@ struct BlockingServiceTests {
             }
             try await group.waitForAll()
         }
-        #expect(try await api.mailbox(mailbox).recipientDenylist.count == 20)
+        #expect(try await aliases(api).count == 21)
     }
 
     @Test func blockingASenderKeepsBothListsIntact() async throws {
@@ -86,7 +126,7 @@ struct BlockingServiceTests {
         _ = try await service.block(shop, in: domain)
         _ = try await service.unblockSender(news, in: domain)
         #expect(try await api.mailbox(mailbox).senderDenylist == ["Spam@bad.example", "bad.example"])
-        #expect(try await api.mailbox(mailbox).recipientDenylist == ["old@example.com", "shop@example.com"])
+        #expect(try await api.mailbox(mailbox).recipientDenylist == ["old@example.com"])
     }
 
     @Test func neverChangesASenderListItCouldNotRead() async throws {
@@ -140,19 +180,35 @@ actor UnreliableAPI: MigaduAPI {
     let base: DemoMigaduAPI
     let failsReadingMailbox: Bool
     let ignoresWrites: Bool
+    let forgetsInternal: Bool
     private(set) var writeCount = 0
 
-    init(base: DemoMigaduAPI, failsReadingMailbox: Bool = false, ignoresWrites: Bool = false) {
+    init(base: DemoMigaduAPI, failsReadingMailbox: Bool = false, ignoresWrites: Bool = false, forgetsInternal: Bool = false) {
         self.base = base
         self.failsReadingMailbox = failsReadingMailbox
         self.ignoresWrites = ignoresWrites
+        self.forgetsInternal = forgetsInternal
     }
 
     func domains() async throws -> [MigaduDomain] { try await base.domains() }
     func domain(named name: String) async throws -> MigaduDomain { try await base.domain(named: name) }
     func diagnostics(for domain: String) async throws -> DiagnosticsReport { try await base.diagnostics(for: domain) }
     func mailboxes(in domain: String) async throws -> [MigaduMailboxSummary] { try await base.mailboxes(in: domain) }
-    func aliases(in domain: String) async throws -> [EmailAddress] { try await base.aliases(in: domain) }
+
+    func aliases(in domain: String) async throws -> [MigaduAlias] {
+        let aliases = try await base.aliases(in: domain)
+        return forgetsInternal ? aliases.map { MigaduAlias(address: $0.address, destinations: $0.destinations) } : aliases
+    }
+
+    func createInternalAlias(_ address: EmailAddress, destination: EmailAddress) async throws {
+        writeCount += 1
+        if !ignoresWrites { try await base.createInternalAlias(address, destination: destination) }
+    }
+
+    func deleteAlias(_ address: EmailAddress) async throws {
+        writeCount += 1
+        if !ignoresWrites { try await base.deleteAlias(address) }
+    }
 
     func mailbox(_ address: EmailAddress) async throws -> MigaduMailbox {
         if failsReadingMailbox { throw MigaduError.unexpectedResponse }

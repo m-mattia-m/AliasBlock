@@ -85,13 +85,26 @@ struct AddressBookTests {
         let api = DemoData.makeAPI()
         let book = try makeBook(api: api)
         await book.refresh()
-        try await api.updateRecipientDenylist(["musicstream@apps.example.com"], of: EmailAddress("catchall@apps.example.com")!)
+        try await api.createInternalAlias(music, destination: EmailAddress("catchall@apps.example.com")!)
+        try await api.deleteAlias(EmailAddress("freegames@apps.example.com")!)
         await book.refresh()
         #expect(book.entry(for: music)?.status == .blocked)
         #expect(book.entry(for: EmailAddress("freegames@apps.example.com")!)?.status == .active)
     }
 
-    /// Blocked addresses come from Migadu's denylist, so deleting their mail must not hide them.
+    @Test func movesOldBlocksOnRefresh() async throws {
+        let api = DemoData.makeAPI()
+        let mailbox = EmailAddress("catchall@apps.example.com")!
+        try await api.updateRecipientDenylist([music.description, "musicstream@a.example.com"], of: mailbox)
+        let book = try makeBook(api: api)
+        await book.refresh()
+        #expect(book.entry(for: music)?.status == .blocked)
+        #expect(book.moveProblems.isEmpty)
+        #expect(try await api.mailbox(mailbox).recipientDenylist.isEmpty)
+        #expect(try await api.aliases(in: "apps.example.com").contains { $0.address == music && $0.isInternal })
+    }
+
+    /// Blocked addresses come from Migadu, so deleting their mail must not hide them.
     @Test func showsBlockedAddressesWithAnEmptyMailbox() async throws {
         let book = try makeBook(reader: DemoMailboxReader(messages: []))
         await book.refresh()
@@ -225,11 +238,11 @@ struct AddressBookTests {
         await book.refresh()
         try await book.block(music, for: .day)
 
-        try await api.updateRecipientDenylist([], of: mailbox)
+        try await api.deleteAlias(music)
         await book.refresh()
         #expect(timers.load().isEmpty)
 
-        try await api.updateRecipientDenylist([music.description], of: mailbox)
+        try await api.createInternalAlias(music, destination: mailbox)
         let reopened = try makeBook(api: api, timers: timers, now: { [later] in later })
         await reopened.refresh()
         #expect(reopened.entry(for: music)?.status == .blocked)

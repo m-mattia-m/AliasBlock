@@ -18,16 +18,25 @@ enum DemoData {
             mailboxes: [
                 MigaduMailbox(
                     address: EmailAddress(localPart: "catchall", domain: "apps.example.com"),
-                    recipientDenylist: ["freegames@apps.example.com", "old-forum@apps.example.com"],
+                    recipientDenylist: [],
                     senderDenylist: ["win@lottery.example"]
                 ),
                 MigaduMailbox(
                     address: EmailAddress(localPart: "inbox", domain: "shop.example.org"),
-                    recipientDenylist: ["raffle@shop.example.org"]
+                    recipientDenylist: []
                 ),
             ],
-            aliases: [EmailAddress(localPart: "info", domain: "shop.example.org")]
+            aliases: [
+                MigaduAlias(address: EmailAddress(localPart: "info", domain: "shop.example.org"), destinations: ["inbox@shop.example.org"]),
+                block("freegames", "apps.example.com", catchAll: "catchall"),
+                block("old-forum", "apps.example.com", catchAll: "catchall"),
+                block("raffle", "shop.example.org", catchAll: "inbox"),
+            ]
         )
+    }
+
+    private static func block(_ name: String, _ domain: String, catchAll: String) -> MigaduAlias {
+        MigaduAlias(address: EmailAddress(localPart: name, domain: domain), destinations: ["\(catchAll)@\(domain)"], isInternal: true)
     }
 
     static func makeReader(now: Date = .now) -> DemoMailboxReader {

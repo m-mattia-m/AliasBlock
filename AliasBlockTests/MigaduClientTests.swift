@@ -62,6 +62,24 @@ struct MigaduClientTests {
         #expect(body == ["sender_denylist": ["a@b.example"]])
     }
 
+    @Test func readsCreatesAndDeletesAliases() async throws {
+        let shop = EmailAddress("shop@example.com")!
+        let json = #"{"address_aliases":[{"address":"shop@example.com","destinations":["catchall@example.com"],"is_internal":true},{"address":"info@example.com","destinations":"catchall@example.com"}]}"#
+        #expect(try await makeClient(json).aliases(in: "example.com").map { $0.isBlock(for: mailbox) } == [true, false])
+
+        try await makeClient("{}").createInternalAlias(shop, destination: mailbox)
+        let create = try #require(StubServer.requests.withLock { $0.first })
+        #expect(create.httpMethod == "POST")
+        #expect(create.url?.path() == "/v1/domains/example.com/aliases")
+        let body = try JSONDecoder().decode([String: String].self, from: #require(StubServer.body(of: create)))
+        #expect(body == ["local_part": "shop", "destinations": "catchall@example.com", "is_internal": "true"])
+
+        try await makeClient("").deleteAlias(shop)
+        let delete = try #require(StubServer.requests.withLock { $0.first })
+        #expect(delete.httpMethod == "DELETE")
+        #expect(delete.url?.path() == "/v1/domains/example.com/aliases/shop")
+    }
+
     @Test func escapesUnusualAddresses() async throws {
         let odd = EmailAddress(localPart: "a/../b?c", domain: "example.com")
         _ = try? await makeClient("{}").mailbox(odd)

@@ -43,8 +43,18 @@ struct MigaduClient: MigaduAPI {
         try await get(MigaduMailbox.self, "domains", address.domain, "mailboxes", address.localPart)
     }
 
-    func aliases(in domain: String) async throws -> [EmailAddress] {
-        try await get(WrappedList<MigaduAlias>.self, "domains", domain, "aliases").elements.map(\.address)
+    func aliases(in domain: String) async throws -> [MigaduAlias] {
+        try await get(WrappedList<MigaduAlias>.self, "domains", domain, "aliases").elements
+    }
+
+    func createInternalAlias(_ address: EmailAddress, destination: EmailAddress) async throws {
+        // Migadu's documentation writes "true" as text here.
+        let alias = ["local_part": address.localPart, "destinations": destination.description, "is_internal": "true"]
+        _ = try await send("POST", ["domains", address.domain, "aliases"], body: try JSONEncoder().encode(alias))
+    }
+
+    func deleteAlias(_ address: EmailAddress) async throws {
+        _ = try await send("DELETE", ["domains", address.domain, "aliases", address.localPart])
     }
 
     func updateRecipientDenylist(_ entries: [String], of mailbox: EmailAddress) async throws {
