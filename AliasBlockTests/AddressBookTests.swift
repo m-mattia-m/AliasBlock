@@ -85,23 +85,26 @@ struct AddressBookTests {
         let api = DemoData.makeAPI()
         let book = try makeBook(api: api)
         await book.refresh()
-        try await api.createInternalAlias(music, destination: EmailAddress("catchall@apps.example.com")!)
-        try await api.deleteAlias(EmailAddress("freegames@apps.example.com")!)
+        try await api.updateRecipientDenylist([music.description, "musicstream@a.example.com"], ofDomain: "apps.example.com")
         await book.refresh()
         #expect(book.entry(for: music)?.status == .blocked)
         #expect(book.entry(for: EmailAddress("freegames@apps.example.com")!)?.status == .active)
     }
 
-    @Test func movesOldBlocksOnRefresh() async throws {
+    @Test func renewsOldBlocksOnRefresh() async throws {
         let api = DemoData.makeAPI()
         let mailbox = EmailAddress("catchall@apps.example.com")!
-        try await api.updateRecipientDenylist([music.description, "musicstream@a.example.com"], of: mailbox)
+        try await api.updateRecipientDenylist([music.description], of: mailbox)
         let book = try makeBook(api: api)
         await book.refresh()
         #expect(book.entry(for: music)?.status == .blocked)
-        #expect(book.moveProblems.isEmpty)
+        #expect(book.renewalProblems.isEmpty)
+        let entries = try #require(try await api.domain(named: "apps.example.com").recipientDenylist)
+        #expect(Set(entries).isSuperset(of: ["musicstream@apps.example.com", "musicstream@a.example.com", "freegames@apps.example.com"]))
+
+        await book.refresh()
+        #expect(book.entry(for: music)?.status == .blocked)
         #expect(try await api.mailbox(mailbox).recipientDenylist.isEmpty)
-        #expect(try await api.aliases(in: "apps.example.com").contains { $0.address == music && $0.isInternal })
     }
 
     /// Blocked addresses come from Migadu, so deleting their mail must not hide them.
@@ -234,15 +237,14 @@ struct AddressBookTests {
         let api = DemoData.makeAPI()
         let timers = InMemoryBlockTimerStore()
         let book = try makeBook(api: api, timers: timers)
-        let mailbox = EmailAddress("catchall@apps.example.com")!
         await book.refresh()
         try await book.block(music, for: .day)
 
-        try await api.deleteAlias(music)
+        try await api.updateRecipientDenylist([], ofDomain: "apps.example.com")
         await book.refresh()
         #expect(timers.load().isEmpty)
 
-        try await api.createInternalAlias(music, destination: mailbox)
+        try await api.updateRecipientDenylist([music.description], ofDomain: "apps.example.com")
         let reopened = try makeBook(api: api, timers: timers, now: { [later] in later })
         await reopened.refresh()
         #expect(reopened.entry(for: music)?.status == .blocked)

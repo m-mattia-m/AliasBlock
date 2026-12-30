@@ -49,16 +49,18 @@ actor DemoMigaduAPI: MigaduAPI {
         return aliasList.filter { $0.address.domain == domain }
     }
 
-    func createInternalAlias(_ address: EmailAddress, destination: EmailAddress) async throws {
-        try check()
-        guard !aliasList.contains(where: { $0.address == address }) else { throw MigaduError.rejected(status: 400) }
-        aliasList.append(MigaduAlias(address: address, destinations: [destination.description], isInternal: true))
-    }
-
     func deleteAlias(_ address: EmailAddress) async throws {
         try check()
         guard aliasList.contains(where: { $0.address == address }) else { throw MigaduError.notFound }
         aliasList.removeAll { $0.address == address }
+    }
+
+    func updateRecipientDenylist(_ entries: [String], ofDomain domain: String) async throws {
+        try check()
+        guard let index = domainList.firstIndex(where: { $0.name == domain }) else { throw MigaduError.notFound }
+        domainList[index] = MigaduDomain(
+            name: domain, catchAllDestinations: domainList[index].catchAllDestinations, recipientDenylist: entries
+        )
     }
 
     func updateRecipientDenylist(_ entries: [String], of mailbox: EmailAddress) async throws {

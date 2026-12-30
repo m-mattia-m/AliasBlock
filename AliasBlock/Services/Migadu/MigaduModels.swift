@@ -3,21 +3,27 @@ import Foundation
 struct MigaduDomain: Decodable, Hashable, Sendable {
     let name: String
     let catchAllDestinations: [String]
+    /// Addresses whose mail Migadu refuses, on the domain and its alias domains.
+    /// `nil` when Migadu did not send the list. It must not be changed then, or existing entries would be lost.
+    let recipientDenylist: [String]?
 
     enum CodingKeys: String, CodingKey {
         case name
         case catchAllDestinations = "catchall_destinations"
+        case recipientDenylist = "recipient_denylist"
     }
 
-    init(name: String, catchAllDestinations: [String]) {
+    init(name: String, catchAllDestinations: [String], recipientDenylist: [String]? = []) {
         self.name = name
         self.catchAllDestinations = catchAllDestinations
+        self.recipientDenylist = recipientDenylist
     }
 
     init(from decoder: any Decoder) throws {
         let values = try decoder.container(keyedBy: CodingKeys.self)
         name = try values.decode(String.self, forKey: .name)
         catchAllDestinations = try values.decodeIfPresent(TextList.self, forKey: .catchAllDestinations)?.items ?? []
+        recipientDenylist = try values.decodeIfPresent(TextList.self, forKey: .recipientDenylist)?.items
     }
 }
 
@@ -96,7 +102,7 @@ struct MigaduAlias: Decodable, Hashable, Sendable {
         isInternal = try values.decodeIfPresent(Bool.self, forKey: .isInternal) ?? false
     }
 
-    /// Whether this alias blocks its address: it is internal and points only to the catch-all mailbox.
+    /// Whether this is a block from an earlier version of the app: it is internal and points only to the catch-all mailbox.
     func isBlock(for catchAll: EmailAddress) -> Bool {
         isInternal && destinations.map { EmailAddress($0, defaultDomain: address.domain) } == [catchAll]
     }

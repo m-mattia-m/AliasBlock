@@ -75,9 +75,9 @@ struct AddressDetailView: View {
                 if let unavailableReason {
                     Text(verbatim: unavailableReason)
                 } else if isBlocked, blockEnd != nil {
-                    Text("Migadu rejects all mail to this address. Once the time is over, the app unblocks it the next time you open it.")
+                    Text("Migadu rejects all mail to this address. A new block can take a few minutes to work. Once the time is over, the app unblocks it the next time you open it.")
                 } else if isBlocked {
-                    Text("Migadu rejects all mail to this address.")
+                    Text("Migadu rejects all mail to this address. A new block can take a few minutes to work.")
                 } else {
                     Text("Blocking also rejects password resets and receipts sent to this address.")
                 }

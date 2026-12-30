@@ -26,8 +26,8 @@ final class AddressBook {
     private(set) var mailProblems: [String: String] = [:]
     /// Why blocks that have ended could not be removed yet.
     private(set) var timerProblems: [String: String] = [:]
-    /// Why blocks from earlier versions could not be moved off the denylist yet.
-    private(set) var moveProblems: [String: String] = [:]
+    /// Why incomplete blocks and blocks from earlier versions could not be renewed yet.
+    private(set) var renewalProblems: [String: String] = [:]
     /// When blocks end, by address in its main spelling.
     private var timers: [EmailAddress: BlockTimer]
     /// Addresses that are being blocked or unblocked right now, in their main spelling.
@@ -204,7 +204,7 @@ final class AddressBook {
             saveToCache()
             if !changedMeanwhile { forgetTimersOfUnblockedAddresses(in: names) }
             await endBlocks(in: names)
-            if !status.oldBlocks.isEmpty { await moveOldBlocks(in: names) } else { moveProblems[name] = nil }
+            if status.needsRenewal { await renewBlocks(in: names) } else { renewalProblems[name] = nil }
             guard !isStopped else { return }
         } catch {
             guard !isStopped else { return }
@@ -320,18 +320,18 @@ final class AddressBook {
         }
     }
 
-    /// Blocks on the denylist don't stop forwarded mail, so they are replaced on the next refresh.
-    private func moveOldBlocks(in names: DomainNames) async {
+    /// Incomplete blocks and blocks from earlier versions let some mail through, so every refresh repairs them.
+    private func renewBlocks(in names: DomainNames) async {
         guard !isStopped else { return }
         do {
-            let blocked = try await blocking.moveOldBlocks(in: names)
+            let blocked = try await blocking.renewBlocks(in: names)
             guard !isStopped else { return }
             changeCounts[names.main, default: 0] += 1
             snapshots[names.main]?.blocked = blocked
-            moveProblems[names.main] = nil
+            renewalProblems[names.main] = nil
             saveToCache()
         } catch {
-            moveProblems[names.main] = error.localizedDescription
+            renewalProblems[names.main] = error.localizedDescription
         }
     }
 

@@ -52,6 +52,19 @@ struct MigaduClientTests {
         #expect(body == ["recipient_denylist": ["a@example.com"]])
     }
 
+    @Test func readsAndSendsTheDomainsDenylist() async throws {
+        let json = #"{"name":"example.com","catchall_destinations":[],"recipient_denylist":["a@example.com"]}"#
+        #expect(try await makeClient(json).domain(named: "example.com").recipientDenylist == ["a@example.com"])
+        #expect(try await makeClient(#"{"name":"example.com"}"#).domain(named: "example.com").recipientDenylist == nil)
+
+        try await makeClient("{}").updateRecipientDenylist(["a@s.example.com"], ofDomain: "example.com")
+        let request = try #require(StubServer.requests.withLock { $0.first })
+        #expect(request.httpMethod == "PATCH")
+        #expect(request.url?.path() == "/v1/domains/example.com")
+        let body = try JSONDecoder().decode([String: [String]].self, from: #require(StubServer.body(of: request)))
+        #expect(body == ["recipient_denylist": ["a@s.example.com"]])
+    }
+
     @Test func readsAndSendsTheSenderDenylist() async throws {
         let json = #"{"address":"catchall@example.com","recipient_denylist":[],"sender_denylist":["a@b.example"]}"#
         #expect(try await makeClient(json).mailbox(mailbox).senderDenylist == ["a@b.example"])
@@ -62,17 +75,10 @@ struct MigaduClientTests {
         #expect(body == ["sender_denylist": ["a@b.example"]])
     }
 
-    @Test func readsCreatesAndDeletesAliases() async throws {
+    @Test func readsAndDeletesAliases() async throws {
         let shop = EmailAddress("shop@example.com")!
         let json = #"{"address_aliases":[{"address":"shop@example.com","destinations":["catchall@example.com"],"is_internal":true},{"address":"info@example.com","destinations":"catchall@example.com"}]}"#
         #expect(try await makeClient(json).aliases(in: "example.com").map { $0.isBlock(for: mailbox) } == [true, false])
-
-        try await makeClient("{}").createInternalAlias(shop, destination: mailbox)
-        let create = try #require(StubServer.requests.withLock { $0.first })
-        #expect(create.httpMethod == "POST")
-        #expect(create.url?.path() == "/v1/domains/example.com/aliases")
-        let body = try JSONDecoder().decode([String: String].self, from: #require(StubServer.body(of: create)))
-        #expect(body == ["local_part": "shop", "destinations": "catchall@example.com", "is_internal": "true"])
 
         try await makeClient("").deleteAlias(shop)
         let delete = try #require(StubServer.requests.withLock { $0.first })

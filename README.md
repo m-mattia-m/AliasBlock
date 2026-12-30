@@ -55,20 +55,19 @@ flowchart LR
     C --> D["Catch-all mailbox"]
     D -.->|"optional forwarding"| E["Your main inbox"]
     F["AliasBlock"] -->|"reads headers over IMAP"| D
-    F -->|"creates and deletes blocks over the API"| B
+    F -->|"adds and removes blocks over the API"| B
 ```
 
-Blocking creates an **internal alias** with the same name. It takes the address away from the catch-all and accepts no
-mail from outside, so nothing is left to forward.
+Blocking adds the address to the domain's **recipient denylist**, once for the domain and once for each domain alias.
+Migadu checks the list first, so nothing is left to forward.
 
 ```mermaid
 flowchart LR
-    A["Mail to opentable@s.example.com"] --> B["Migadu rewrites the domain alias:<br>opentable@services.example.com"]
-    B --> C{"Does an internal alias<br>with this name exist?"}
-    C -->|"yes: blocked"| D["Mail is refused"]
-    D --> E["Sender gets an error"]
-    C -->|"no: active"| F["Catch-all mailbox"]
-    F -.->|"optional"| G["Forwarded to your main inbox"]
+    A["Mail to opentable@s.example.com"] --> B{"Is this address on the<br>domain's recipient denylist?"}
+    B -->|"yes: blocked"| C["Mail is refused"]
+    C --> D["Sender gets an error"]
+    B -->|"no: active"| E["Catch-all mailbox"]
+    E -.->|"optional"| F["Forwarded to your main inbox"]
 ```
 
 ## Quick start
@@ -84,8 +83,8 @@ Needs a domain with exactly one catch-all mailbox.
 
 - **End of a block:** timed blocks end the next time you open the app.
 - **Source of truth:** Migadu. Changes in the admin panel show up in the app.
-- **Your aliases are safe:** the app only deletes internal aliases that point to nothing but the catch-all mailbox.
-- **Early version:** the refusal follows Migadu's documentation and is not confirmed with real mail yet. Test it with a throwaway address first.
+- **All spellings:** a block always covers the domain and its domain aliases. If only one is on the denylist, the app adds the others. To unblock in the admin panel, remove all of them.
+- **Give it a few minutes:** Migadu needs a moment to apply a new block.
 - **Blocked senders:** still use the mailbox's denylist, which may not stop forwarded mail.
 
 ## Docs

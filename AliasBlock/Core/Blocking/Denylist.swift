@@ -1,13 +1,13 @@
 import Foundation
 
-/// A mailbox's recipient or sender denylist, exactly as Migadu returned it.
+/// A recipient or sender denylist, exactly as Migadu returned it.
 ///
 /// Entries added in the Migadu admin panel are kept untouched, even ones this app does not understand.
 struct Denylist: Equatable, Sendable {
     let rawEntries: [String]
-    /// The mailbox's own domain. Used for recipients that have no "@". `nil` for senders,
+    /// The domain the list belongs to. Used for recipients that have no "@". `nil` for senders,
     /// because an entry without "@" may be a whole domain there.
-    let mailboxDomain: String?
+    let defaultDomain: String?
 
     /// The blocked addresses of a domain, each in its main spelling.
     func addresses(in names: DomainNames) -> Set<EmailAddress> {
@@ -23,12 +23,12 @@ struct Denylist: Equatable, Sendable {
 
     func adding(_ addresses: [EmailAddress]) -> Denylist {
         let missing = addresses.filter { !contains($0) }.map(\.description)
-        return Denylist(rawEntries: rawEntries + missing, mailboxDomain: mailboxDomain)
+        return Denylist(rawEntries: rawEntries + missing, defaultDomain: defaultDomain)
     }
 
     func removing(_ addresses: [EmailAddress]) -> Denylist {
         let kept = rawEntries.filter { entry in !addresses.contains { $0 == address(for: entry) } }
-        return Denylist(rawEntries: kept, mailboxDomain: mailboxDomain)
+        return Denylist(rawEntries: kept, defaultDomain: defaultDomain)
     }
 
     /// Compares two lists, ignoring order and capitalisation.
@@ -37,7 +37,7 @@ struct Denylist: Equatable, Sendable {
     }
 
     private func address(for entry: String) -> EmailAddress? {
-        mailboxDomain.map { EmailAddress(entry, defaultDomain: $0) } ?? EmailAddress(entry)
+        defaultDomain.map { EmailAddress(entry, defaultDomain: $0) } ?? EmailAddress(entry)
     }
 
     private func normalized(_ entry: String) -> String {

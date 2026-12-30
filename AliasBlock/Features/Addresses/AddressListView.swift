@@ -171,7 +171,7 @@ private struct AddressListNotices: View {
     let book: AddressBook
 
     var body: some View {
-        let hasNotices = book.savedDataDate != nil || !book.serverProblems.isEmpty || !book.mailProblems.isEmpty || !book.timerProblems.isEmpty || !book.moveProblems.isEmpty
+        let hasNotices = book.savedDataDate != nil || !book.serverProblems.isEmpty || !book.mailProblems.isEmpty || !book.timerProblems.isEmpty || !book.renewalProblems.isEmpty
         if hasNotices {
             Section {
                 if let date = book.savedDataDate {
@@ -183,8 +183,8 @@ private struct AddressListNotices: View {
                 ForEach(book.timerProblems.sorted(by: { $0.key < $1.key }), id: \.key) { domain, problem in
                     Label("Some blocks of \(domain) have ended but could not be removed yet. \(problem)", systemImage: "timer")
                 }
-                ForEach(book.moveProblems.sorted(by: { $0.key < $1.key }), id: \.key) { domain, problem in
-                    Label("Some older blocks of \(domain) don't work reliably yet, because they could not be renewed. \(problem)", systemImage: "exclamationmark.triangle")
+                ForEach(book.renewalProblems.sorted(by: { $0.key < $1.key }), id: \.key) { domain, problem in
+                    Label("Some blocks of \(domain) don't work reliably yet, because they could not be renewed. \(problem)", systemImage: "exclamationmark.triangle")
                 }
                 ForEach(book.mailProblems.sorted(by: { $0.key < $1.key }), id: \.key) { domain, problem in
                     Label { Text(verbatim: "\(domain): \(problem)") } icon: { Image(systemName: "envelope.badge.shield.half.filled") }

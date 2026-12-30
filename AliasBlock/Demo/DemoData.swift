@@ -5,8 +5,19 @@ enum DemoData {
     static let account = MigaduAccount(email: "demo@example.com", apiKey: Secret("demo"))
 
     static let domains = [
-        MigaduDomain(name: "apps.example.com", catchAllDestinations: ["catchall@apps.example.com"]),
-        MigaduDomain(name: "shop.example.org", catchAllDestinations: ["inbox@shop.example.org"]),
+        MigaduDomain(
+            name: "apps.example.com",
+            catchAllDestinations: ["catchall@apps.example.com"],
+            recipientDenylist: [
+                "freegames@apps.example.com", "freegames@a.example.com",
+                "old-forum@apps.example.com", "old-forum@a.example.com",
+            ]
+        ),
+        MigaduDomain(
+            name: "shop.example.org",
+            catchAllDestinations: ["inbox@shop.example.org"],
+            recipientDenylist: ["raffle@shop.example.org"]
+        ),
         MigaduDomain(name: "old.example.net", catchAllDestinations: []),
     ]
 
@@ -28,15 +39,8 @@ enum DemoData {
             ],
             aliases: [
                 MigaduAlias(address: EmailAddress(localPart: "info", domain: "shop.example.org"), destinations: ["inbox@shop.example.org"]),
-                block("freegames", "apps.example.com", catchAll: "catchall"),
-                block("old-forum", "apps.example.com", catchAll: "catchall"),
-                block("raffle", "shop.example.org", catchAll: "inbox"),
             ]
         )
-    }
-
-    private static func block(_ name: String, _ domain: String, catchAll: String) -> MigaduAlias {
-        MigaduAlias(address: EmailAddress(localPart: name, domain: domain), destinations: ["\(catchAll)@\(domain)"], isInternal: true)
     }
 
     static func makeReader(now: Date = .now) -> DemoMailboxReader {
